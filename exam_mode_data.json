@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-11-27T13:36:07.857Z",
+  "publishedAt": "2026-12-01T18:22:37.775Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -68,6 +68,12 @@
       "id": "cat_mwz0p1pn_f6ndy",
       "name": "Chem 2026 boards MCQ",
       "subject": "Chemistry",
+      "description": ""
+    },
+    {
+      "id": "cat_mx50nipi_pwevl",
+      "name": "2024 CS Board MCQ",
+      "subject": "Computer Science",
       "description": ""
     }
   ],
@@ -96754,6 +96760,4551 @@
         }
       ],
       "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_xr1yp",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "State True or False:\nThe Python interpreter handles logical errors during code execution.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_5i11b",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Identify the output of the following code snippet:\n```python\ntext = \"PYTHONPROGRAM\"\ntext = text.replace('PY', '#')\nprint(text)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`#THONPROGRAM`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`##THON#ROGRAM`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`#THON#ROGRAM`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`#YTHON#ROGRAM`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_4z2fn",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which of the following expressions evaluates to `False`?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`not(True) and False`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`True or False`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`not(False and True)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`True and not(False)`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_r5hhh",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What is the output of the expression?\n```python\ncountry = 'International'\nprint(country.split(\"n\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`('I', 'ter', 'atio', 'al')`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`['I', 'ter', 'atio', 'al']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`['I', 'n', 'ter', 'n', 'atio', 'n', 'al']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_jguk3",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "What will be the output of the following code snippet?\n```python\nmessage = \"World Peace\"\nprint(message[-2::-2])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "ce lo",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_8qyk4",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What will be the output of the following code?\n```python\ntuple1 = (1, 2, 3)\ntuple2 = tuple1\ntuple1 += (4,)\nprint(tuple1 == tuple2)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`True`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`False`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`tuple1`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_wwqgz",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "If `my_dict` is a dictionary as defined below, then which of the following statements will raise an exception?\n```python\nmy_dict = {'apple': 10, 'banana': 20, 'orange': 30}\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`my_dict.get('orange')`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`print(my_dict['apple', 'banana'])`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`my_dict['apple'] = 20`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`print(str(my_dict))`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_26eh2",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What does the `list.remove(x)` method do in Python?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Removes the element at index `x` from the list",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Removes the first occurrence of value `x` from the list",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Removes all occurrences of value `x` from the list",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Removes the last occurrence of value `x` from the list",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_v9qh0",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "If a table which has one Primary key and two alternate keys. How many Candidate keys will this table have?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "1",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_alv7o",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "Write the missing statement to complete the following code:\n```python\nfile = open(\"example.txt\", \"r\")\ndata = file.read(100)\n_____________________ #Move the file pointer to the beginning of the file\nnext_data = file.read(50)\nfile.close()\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "file.seek(0)",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_xu8l6",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "State whether the following statement is True or False:\nThe `finally` block in Python is executed only if no exception occurs in the `try` block.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc8_588qe",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What will be the output of the following code?\n```python\nc = 10\ndef add():\n    global c\n    c = c + 2\n    print(c, end='#')\nadd()\nc = 15\nprint(c, end='%')\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`12%15#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`15#12%`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`12#15%`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`12%15#`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_iviua",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "Which SQL command can change the degree of an existing relation?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "ALTER TABLE",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_b6l6i",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What will be the output of the query?\n```sql\nSELECT * FROM products WHERE product_name LIKE 'App%';\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Details of all products whose names start with `'App'`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Details of all products whose names end with `'App'`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Names of all products whose names start with `'App'`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Names of all products whose names end with `'App'`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_ttdaz",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "In which datatype the value stored is padded with spaces to fit the specified length.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`DATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`VARCHAR`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`FLOAT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`CHAR`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_qyeux",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which aggregate function can be used to find the cardinality of a table?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`sum()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`count()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`avg()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`max()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_ve8up",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which protocol is used to transfer files over the Internet?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "HTTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "FTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "PPP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "HTTPS",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_vvh8p",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which network device is used to connect two networks that use different protocols?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Modem",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Gateway",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Switch",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Repeater",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_zqs2b",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "Which switching technique breaks data into smaller packets for transmission, allowing multiple packets to share the same network resources.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Packet Switching",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_5tt9y",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A): Positional arguments in Python functions must be passed in the exact order in which they are defined in the function signature.\nReasoning (R): This is because Python functions automatically assign default values to positional arguments.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation for A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true and R is not the correct explanation for A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A is True but R is False",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A is False but R is True",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_2g6r0",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A): A `SELECT` command in SQL can have both `WHERE` and `HAVING` clauses.\nReasoning (R): `WHERE` and `HAVING` clauses are used to check conditions, therefore, these can be used interchangeably.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are true and R is the correct explanation for A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are true and R is not the correct explanation for A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A is True but R is False",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A is False but R is True",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_oghee",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "State True or False :\n\"In Python, tuple is a mutable data type\".",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_0xke1",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "The primary key is selected from the set of ___________ .",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "composite keys",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "alternate keys",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "candidate keys",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "foreign keys",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_jeo26",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What will be the output of the following statement ?\n```python\nprint(6 + 5/4**2 // 5 + 8)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`-14.0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`14.0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`14`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`-14`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_oi3ol",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Select the correct output of the code :\n```python\nS = \"text#next\"\nprint(S.strip(\"t\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`ext#nex`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`ex#nex`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`text#nex`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`ext#next`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_q7m7j",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "In SQL, which command will be used to add a new record in a table ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`UPDATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`ADD`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`INSERT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`ALTER TABLE`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_z33nh",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "'L' in HTML stands for :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Large",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Language",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Long",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Laser",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_21n6e",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Identify the valid Python identifier from the following :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`2user`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`user@2`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`user_2`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`user 2`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_5b304",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options :\n```python\nGame = \"World Cup 2023\"\nprint(Game[-6::-1])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`CdrW`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`ce o`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`puC dlroW`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_d523y",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Predict the output of the following Python statements :\n```python\n>>> import statistics as s\n>>> s.mode([10, 20, 10, 30, 10, 20, 30])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`30`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`20`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`10`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`18.57`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_8lnuk",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which of the following output will never be obtained when the given code is executed ?\n```python\nimport random\nShuffle = random.randrange(10) + 1\nDraw = 10 * random.randrange(5)\nprint(\"Shuffle\", Shuffle, end=\"#\")\nprint(\"Draw\", Draw)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`Shuffle 1 # Draw 0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Shuffle 10 # Draw 10`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`Shuffle 10 # Draw 0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Shuffle 11 # Draw 50`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_jncw6",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Ethernet card is also known as :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "LIC",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "MIC",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "NIC",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "OIC",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_q2n7v",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "What will be the output of the given code ?\n```python\na = 10\ndef convert(b=20):\n    a = 30\n    c = a + b\n    print(a, c)\n\nconvert(30)\nprint(a)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "30 60\n10",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_8903u",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "For the following Python statement :\n```python\nN = (25)\n```\nWhat shall be the type of `N` ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Integer",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "String",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Tuple",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "List",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_pt67b",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Mr. Ravi is creating a field that contains alphanumeric values and fixed lengths. Which MySQL data type should he choose for the same ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`VARCHAR`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`CHAR`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`LONG`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`NUMBER`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_zx207",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "Fill in the blank :\nThe full form of WWW is __________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "World Wide Web",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_pwh7s",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "__________ files are stored in a computer in a sequence of bytes.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Text",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Binary",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "CSV",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Notepad",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_mp21t",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A) : Global variables are accessible in the whole program.\nReason (R) : Local variables are accessible only within a function or block in which it is declared.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_5nlcc",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A) : If numeric data are to be written to a text file, the data needs to be converted into a string before writing to the file.\nReason (R) : `write()` method takes a string as an argument and writes it to the text file.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_2npqe",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "State True or False:\nWhile defining a function in Python, the positional parameters in the function header must always be written after the default parameters.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_b85ds",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "The `SELECT` statement when combined with ________ clause, returns records without repetition.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`DISTINCT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`DESCRIBE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`UNIQUE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`NULL`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_y8nf8",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What will be the output of the following statement :\n```python\nprint(16*5/4*2/5 - 8)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`-3.33`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`6.0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`0.0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`-13.33`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_rxz4y",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "What possible output from the given options is expected to be displayed when the following Python code is executed?\n```python\nimport random\nSignal = ['RED', 'YELLOW', 'GREEN']\nfor K in range(2, 0, -1):\n    R = random.randrange(K)\n    print(Signal[R], end='#')\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`YELLOW # RED #`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`RED # GREEN #`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`GREEN # RED #`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`YELLOW # GREEN #`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_44vkx",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "In SQL, the aggregate function which will display the cardinality of the table is ________",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`sum()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`count(*)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`avg()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`sum(*)`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_xdyba",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which protocol out of the following is used to send and receive emails over a computer network ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "PPP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "HTTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "FTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "SMTP",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_vva3g",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Identify the invalid Python statement from the following:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`d = dict()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`e = {}`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`f = []`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`g = dict{}`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_usra6",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options:\n```python\nmyStr = \"MISSISSIPPI\"\nprint(myStr[:4] + \"#\" + myStr[-5:])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`MISSI#SIPPI`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`MISS#SIPPI`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`MISS#IPPIS`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`MISSI#IPPIS`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_keoys",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Identify the statement from the following which will raise an error:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`print(\"A\"*3)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`print(5*3)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`print(\"15\" + 3)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`print(\"15\" + \"13\")`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_x2qtv",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Select the correct output of the following code :\n```python\nevent = \"G20 Presidency@2023\"\nL = event.split(' ')\nprint(L[::-2])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`'G20'`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`['Presidency@2023']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`['G20']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`'Presidency@2023'`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_26qx1",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which of the following options is the correct unit of measurement for network bandwidth ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "KB",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Bit",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Hz",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Km",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_btio0",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Observe the given Python code carefully:\n```python\na = 20\ndef convert(a):\n    b = 20\n    a = a + b\n\nconvert(10)\nprint(a)\n```\nSelect the correct output from the given options:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`10`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`20`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`30`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyc9_1g5kq",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "State whether the following statement is True or False:\nWhile handling exceptions in Python, name of the exception has to be compulsorily added with `except` clause.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyca_iaove",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Which of the following is not a DDL command in SQL?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`DROP`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`CREATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`UPDATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`ALTER`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyca_x3rv3",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "integer",
+      "text": "Fill in the blank:\n________ is a set of rules that needs to be followed by the communicating parties in order to have a successful and reliable data communication over a network.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Protocol",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyca_j0902",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Consider the following Python statement:\n```python\nF = open('CONTENT.TXT')\n```\nWhich of the following is an invalid statement in Python?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`F.seek(1, 0)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`F.seek(0, 1)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`F.seek(0, -1)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`F.seek(0, 2)`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyca_skjd4",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A): CSV file is a human readable text file where each line has a number of fields, separated by comma or some other delimiter.\nReason (R): `writerow()` method is used to write a single row in a CSV file.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A) is true but (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(A) is false but (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50tyca_k6iw5",
+      "subject": "Computer Science",
+      "categoryId": "cat_mx50nipi_pwevl",
+      "type": "single",
+      "text": "Assertion (A): The expression `\"HELLO\".sort()` in Python will give an error.\nReason (R): `sort()` does not exist as a method/function for strings in Python.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both (A) and (R) are true and (R) is the correct explanation for (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both (A) and (R) are true and (R) is not the correct explanation for (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A) is true but (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(A) is false but (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_fsskn",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "State if the following statement is True or False:\nUsing the `statistics` module, the output of the below statements will be `20`:\n```python\nimport statistics\nstatistics.median([10, 20, 10, 30, 10, 20, 30])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_is0nz",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following code?\n```python\nL = [\"India\", \"Incredible\", \"Bharat\"]\nprint(L[1][0] + L[2][-1])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`IT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`it`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`It`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`iT`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_wyzpq",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Consider the given expression:\n```python\nprint(19 < 11 and 29 > 19 or not 75 > 30)\n```\nWhich of the following will be the correct output of the given expression?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`True`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`False`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`Null`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "No output",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_po2gw",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "In SQL, which type of Join(s) may contain duplicate column(s)?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Equi Join / Inner Join / Cross Join / Left Join / Right Join (any join other than Natural Join)",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_p9mq8",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following Python code?\n```python\nstr = \"Soft Skills\"\nprint(str[-3::-3])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`lSf`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Stkl`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`Stki`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`I`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_aan2d",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "Write the output of the following Python code:\n```python\nfor k in range(7, 40, 6):\n    print(k, end='-')\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "7-13-19-25-31-37-",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_s7kh5",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "What will be the output of the following Python statement:\n```python\nprint(10 - 3**2**2 + 144 / 12)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "-59.0",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_hdqng",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "Consider the given SQL Query:\n```sql\nSELECT department, COUNT(*) FROM employees HAVING COUNT(*) > 5 GROUP BY department;\n```\nSaanvi is executing the query but not getting the correct output. Write the correction.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "SELECT department, COUNT(*) FROM employees GROUP BY department HAVING COUNT(*) > 5;",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_arpy0",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following Python code?\n```python\ntry:\n    x = 10 / 0\nexcept Exception:\n    print(\"Some other error!\")\nexcept ZeroDivisionError:\n    print(\"Division by zero error!\")\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`Division by zero error!`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Some other error!`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`ZeroDivisionError`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Nothing is printed",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_97nmd",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following Python code?\n```python\nmy_dict = {\"name\": \"Alicia\", \"age\": 27, \"city\": \"DELHI\"}\nprint(my_dict.get(\"profession\", \"Not Specified\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`Alicia`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`DELHI`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`None`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Not Specified`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_2x4s6",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What possible output is expected to be displayed on the screen at the time of execution of the Python program from the following code?\n```python\nimport random\nL = [10, 30, 50, 70]\nLower = random.randint(2, 2)\nUpper = random.randint(2, 3)\nfor K in range(Lower, Upper + 1):\n    print(L[K], end=\"@\")\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`50@70@`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`90@`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`10@30@50@`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`10@30@50@70@`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_z8ilq",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following Python code?\n```python\ni = 5\nprint(i, end='@@')\ndef add():\n    global i\n    i = i + 7\n    print(i, end='##')\nadd()\nprint(i)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`5@@12##15`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`5@@5##12`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`5@@12##12`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`12@@12##12`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_uvs7d",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which SQL command can change the cardinality of an existing relation?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`Insert`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Delete`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both a) & b)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Drop`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_emqcs",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What is the output of the given Python code?\n```python\nst = 'Waterskiing is thrilling!'\nprint(st.split(\"i\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`['Watersk', 'ng', 's thr', 'll', 'ng!']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`['Watersk', '', 'ng ', 's thr', 'll', 'ng!']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`['Watersk', 'i', 'ng ', 's thr', 'll', 'ng!']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_uxd8d",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "In SQL, a relation consists of 5 columns and 6 rows. If 2 columns and 3 rows are added to the existing relation, what will be the updated degree of a relation?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Degree: 7",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Degree: 8",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Degree: 9",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Degree: 6",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_ql4t0",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which SQL command is used to remove a column from a table in MySQL?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`UPDATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`ALTER`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`DROP`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`DELETE`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_rciss",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "________ is a protocol used for retrieving emails from a mail server.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "SMTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "FTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "POP3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "PPP",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_t04iw",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is correct about using a Hub and Switch in a computer network?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A hub sends data to all devices in a network, while a switch sends data to the specific device.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A hub sends data only to the devices it is connected to, while a switch sends data to all devices in a network.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A hub and switch function the same way and can be used interchangeably.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A hub and switch are both wireless networking devices.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpd_k0qjy",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is used to create the structure of a web page?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "CSS",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "HTML",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "JavaScript",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "FTP",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_g27xi",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): The expression `(1, 2, 3, 4).append(5)` in Python will modify the original sequence datatype.\nReason (R): The `append()` method adds an element to the end of a list and modifies the list in place.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are True and R is the correct explanation for A.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are True and R is not the correct explanation for A.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A is True but R is False.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A is False but R is True.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_5ishm",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): A primary key must be unique and cannot have NULL values.\nReasoning (R): The primary key uniquely identifies each row in the table.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both A and R are True and R is the correct explanation for A.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both A and R are True and R is not the correct explanation for A.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A is True but R is False.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A is False but R is True.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_aoc2u",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "State True or False:\n\"A Python List must always contain all its elements of same data type.\"",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_bycem",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following statement?\n```python\nprint(14 % 3**2 * 4)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`16`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`64`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`20`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`256`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_9td5a",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Identify the correct output of the following code snippet:\n```python\ngame = \"Olympic2024\"\nprint(game.index(\"C\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`6`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`-1`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`ValueError`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_tux87",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is the correct identifier ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`global`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Break`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`def`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`with`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_yjsjj",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Identify the invalid Python statement out of the following options:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`print(\"A\", 10, end=\"*\")`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`print(\"A\", sep=\"*\", 10)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`print(\"A\", 10, sep=\"*\")`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`print(\"A\" * 10)`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_8j9rz",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options:\n```python\nL = ['TIC', 'TAC']\nprint(L[::-1])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`['CIT', 'CAT']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`['TIC', 'TAC']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`['CAT', 'CIT']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`['TAC', 'TIC']`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_hlzr7",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following operator evaluates to `True` if the variable on either side of the operator points towards the same memory location and `False` otherwise?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`is`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`is not`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`and`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`or`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_zkb59",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options:\n```python\nD = {'S01': 95, 'S02': 96}\nfor I in D:\n    print(I, end='#')\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`S01#S02#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`95#96#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`S01,95#S02,96#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`S01#95#S02#96#`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_0sp22",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "While creating a table, which constraint does not allow insertion of duplicate values in the table ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`UNIQUE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`DISTINCT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`NOT NULL`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`HAVING`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_y7362",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options:\n```python\ndef Change(N):\n    N = N + 10\n    print(N, end='$$')\n\nN = 15\nChange(N)\nprint(N)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`25$$15`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`15$$25`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`25$$25`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`2525$$`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_koa7v",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Consider the statements given below and then choose the correct output from the given options:\n```python\nN = '5'\ntry:\n    print('WORD' + N, end='#')\nexcept:\n    print('ERROR', end='#')\nfinally:\n    print('OVER')\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`ERROR#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`WORD5#OVER`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`WORD5#`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`ERROR#OVER`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_v04wc",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following built-in function/method returns a dictionary?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`dict()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`keys()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`values()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`items()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_xlpch",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is a DML command in SQL?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`UPDATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`CREATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`ALTER`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`DROP`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_tzg1j",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which aggregate function in SQL displays the number of values in the specified column ignoring the NULL values?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`len()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`count()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`number()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`num()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_0strk",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "In MySQL, which type of value should not be enclosed within quotation marks?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`DATE`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`VARCHAR`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`FLOAT`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`CHAR`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_stzif",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "State True or False:\nIf table A has 6 rows and 3 columns, and table B has 5 rows and 2 columns, the Cartesian product of A and B will have 30 rows and 5 columns.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_2f5sn",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following networking devices is used to regenerate and transmit the weakened signal ahead ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hub",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ethernet Card",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Repeater",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Modem",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_5xzc7",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following options is the correct protocol used for phone calls over the internet?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "PPP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "FTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "HTTP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "VoIP",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_b8rt3",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "Expand ARPANET.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Advanced Research Projects Agency Network",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_u79nh",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): For a binary file opened using `'rb'` mode, the `pickle.dump()` method will display an error.\nReason (R): The `pickle.dump()` method is used to read from a binary file.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true but, Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false but, Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_7plpg",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): We can retrieve records from more than one table in MySQL.\nReason (R): Foreign key is used to establish a relationship between two tables.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation for Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is not the correct explanation for Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true but, Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false but, Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_ajg9k",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "State if following statement is True or False:\nIf `T` is a tuple and `L` is a list, then `T + L` is a valid statement in Python.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_ibnsf",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Identify the output of the following code segment :\n```python\ns = \"an apple. a toy.\"\ns = s.find('a', 2)\nprint(s)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`1`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`3`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`'a'`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_t2ja4",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What is the value of the following expression?\n`3 + 3.00, 3**3.0`",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`[6.0, 27.0]`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`(6.0, 9.0)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`(6, 27)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`(6.0, 27.0)`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_6nlke",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What is the output of the following expression?\n```python\nSports = \"Paralympic Games\"\nprint(Sports.split(\"m\"))\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`['Paraly', 'm', 'pic Ga', 'm', 'es']`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`('Paraly', 'm', 'pic Games')`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`('Paraly', 'pic Ga', 'es')`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`['Paraly', 'pic Ga', 'es']`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_hm28z",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "What will be the output of the following code segment?\n```python\np = list(\"Session 2024-25\")\nprint(p[10:20:])\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "['2', '4', '-', '2', '5']",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_gk1k0",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is a mapped data type ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "List",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sets",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dictionary",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Boolean",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_o6evb",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "If the dictionary `D1` is defined as:\n`D1 = {1: 'a', 2: 'b'}`\nthen which of the following statements is incorrect and hence will result in an error ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`D1.get(1)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`D1.get(3)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`D1.del(1)`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`D1.clear()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_i5r5x",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following list methods accepts exactly 2 parameters ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`append()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`extend()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`insert()`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`pop()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_qeshk",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "In a particular examination, there are 50 candidates with roll numbers from 997601 to 997650. The data of these candidates is stored in a table in a database. What is the domain of the column which stores the roll numbers of the candidates ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Integers from 997601 to 997650 (or set of all valid roll numbers {997601, 997602, ..., 997650})",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_3z6dt",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "A text file `song.txt` contains the following contents in it :\n`Life goes on as it never ends`\nWhat will be the output of the following code snippet ?\n```python\nf1 = open(\"song.txt\", \"r\")\ns1 = f1.read(5)\ns2 = f1.readline(4)\ns3 = f1.read(3)\nprint(s1, s3, sep=\"#\")\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`goes# on`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`Life #goes# on`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`Life # on`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`Error`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_6xgx5",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "State whether the following statement is True or False:\nIn Python, the `print()` evaluates the expression before displaying it on the screen.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "True",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "False",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_vim9k",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What will be the output of the following code segment?\n```python\na = 5\ndef func_1(b=10):\n    global a\n    a = b - 10\n    b += a\n    print(a, b)\n\nfunc_1(a)\n```",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`0 5`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`5 0`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`0 -5`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`-5 0`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_8f7fr",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "integer",
+      "text": "Write any two DDL commands.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "CREATE, ALTER (or DROP, TRUNCATE)",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_nufen",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following is not a valid relational operator used with `WHERE` clause in SQL?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`>`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`<=`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`=>`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`<>`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_82p5w",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "What is the default format of date in MySQL?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`DD-MM-YYYY`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`MM-DD-YYYY`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`YYYY-MM-DD`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`YYYY-DD-MM`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_ta67b",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Ginni has created a table, `SCORES` in MySQL to store runs scored by players in a cricket match. The table contains the following records :\n\n| PLAYER | SCORE |\n| :--- | :--- |\n| Ranveer | 50 |\n| Sukesh | 35 |\n| Mirza | 10 |\n| John | 51 |\n| Murugan | 70 |\n\nWhich of the following statements will give `10` as output ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`SELECT MAX(Score) FROM Scores;`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`SELECT MIN(Score) FROM Scores;`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`SELECT SUM(Score) FROM Scores;`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`SELECT AVG(Score) FROM Scores;`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_hr257",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following devices is essential to set up a wired LAN ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Modem",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "NIC",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Repeater",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Firewall",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_n8br8",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which network device serves as the entry and exit point of a network, as all data coming in or going out of a network must first pass through it ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Modem",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Gateway",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Switch",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Repeater",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_il8mt",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Which of the following IP addresses is valid ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`122.94.96.212`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`212.254.258.210`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`210.10.12.156.209`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`122.294.56.68`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_4jtel",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): Every object in Python is assigned a unique identity (ID).\nReason (R): ID remains the same for the lifetime of that object.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of the Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx50vnpe_gf60a",
+      "subject": "Computer Science",
+      "categoryId": "cat_phy_elec",
+      "type": "single",
+      "text": "Assertion (A): Foreign key column of a table cannot have NULL entries.\nReason (R): Primary key column of a table cannot have NULL entries.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Assertion (A) and Reason (R) are true and Reason (R) is the correct explanation of the Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation for Assertion (A).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Assertion (A) is true, but Reason (R) is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Assertion (A) is false, but Reason (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
       "marks": 1,
       "negativeMarks": 0,
       "solution": "",
