@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-01T19:02:53.102Z",
+  "publishedAt": "2026-12-03T13:14:25.195Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -98,6 +98,18 @@
       "id": "cat_mx52brcx_0swym",
       "name": "CS PB 1 KV MCQs all region",
       "subject": "Computer Science",
+      "description": ""
+    },
+    {
+      "id": "cat_mx7kn11r_69o5s",
+      "name": "YOGA 2026 Boards MCQs",
+      "subject": "Yoga",
+      "description": ""
+    },
+    {
+      "id": "cat_mx7knfvq_c2ab8",
+      "name": "YOGA 2025 boards MCQ",
+      "subject": "Yoga",
       "description": ""
     }
   ],
@@ -117009,6 +117021,7491 @@
         {
           "id": "D",
           "text": "(A) is false but (R) is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr0_xajqu",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "To do any calculation in the spreadsheet, we need to use ________ symbol.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`+`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`=`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`/`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_v40lb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Any message is conveyed in the best way when it is conveyed in a ________ way.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Accurate",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Clear",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Concise",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_hirr9",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Few sources which could inspire and motivate students to achieve goals are :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Films & Social Media",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Expansive thoughts",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Day dreaming",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Holiday with family & friends",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_vuizb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Green Job initiative was launched by ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "UNEP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "UNESCO",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "CRY",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "WHO",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_hbule",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Entrepreneurship is ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "An art",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A science",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both art and science",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_n1rc0",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Personality of an individual depends on ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Family Background",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Educational status",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Behavioral patterns",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_o12cc",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Neti removes excess mucus and impurities from ________ cavity.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nasal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mouth",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Abdomen",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Thoracic",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_owlgv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Bad stress causes ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Anxiety",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sleeplessness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Frustration",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_6tr7b",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "An obese person must consume ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fat rich diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "High fiber diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Low nutrient diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "High Calorie diet",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr1_06r37",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "________ channelizes prana in the balanced way.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Shatkarma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Swadhyaya",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranayam",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_cxh59",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "A balanced diet is very important for ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nourishing the body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Protection from diseases",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Joy and cheerfulness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_zulja",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Bhujangasana is an example of ________ asana.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Meditative",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cultural",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Relaxative",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_c3l17",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "________ diet is relatable to the expansion of life span.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Sattvik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Tamsik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Rajsik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_7xzy7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Who defines yoga as \"yogah cittavriti nirodah\"?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Lord Krishna",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Swami Vivekananda",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Maharishi Patanjali",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Bhagavad Gita",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_rqggg",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Ashtanga Yoga has ________ limbs.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_m434h",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "The Annamaya Kosh refers to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mind",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Brain",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Soul",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_vb5kr",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Bronchial asthma is the disease of ________ system.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardio",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Respiratory",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Circulatory",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Nervous",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_dcqfk",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Fluctuations in ________ level is indicative of Hypertension.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "BMI",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Glucose",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Blood pressure",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Infection",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_euw9u",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "________ Yoga is the path of selfless action.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Karma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Jnana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhakti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hatha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_himaq",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Sthiram Sukham Asanam has been illustrated in ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhagavad Gita",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Patanjali Yog Sutras",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Vedas",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_w7bc6",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "For still gazing, we usually make use of a ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Flower",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Book",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Candle",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pen",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_dvpb1",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Yoga scriptures firmly discourage the habit of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Over eating",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Regularly exercising",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Observing meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Controlling the senses",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_lno5i",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "A ________ life style is generally the cause of ill health.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Active",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Simple",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Sedentary",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Classy",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_7wxe9",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Samatvam Yog Uchyate is the practice of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Elasticity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Equality",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Equanimity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Excitability",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_tyeys",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Tamsik food is identified as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Over ripe and uncooked",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sour and bitter",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Tasty",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Frozen",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_9tfo9",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "People under chronic stress are more susceptible to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Viral diseases",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mental problems",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Emotional disturbances",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_qwz17",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Milk and ghee are good examples of ________ food.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nourishing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Strength building",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Immunity booster",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_twbfp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "During emergency, ________ helps save life of a person.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Making video",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Group Discussions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Panic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "First aid",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_b4ssx",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "In yoga, the cleansing techniques to purify body are called ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Samadhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Shatkarma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhakti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Swadhyay",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_thp78",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "The BMI reading of 30 kg/m^2 and above states the risk of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Obesity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Arthritis",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hypertension",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_za0p5",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "What is a sentence?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A group of ideas that forms a complete paragraph.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A group of words that communicates a complete thought or meaning.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A set of rules that we must follow to write correctly.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A set of words that contains basic punctuation marks.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_li3mj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "integer",
+      "text": "Define the term \"stress\".",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Stress is a state of mental or emotional strain or tension resulting from adverse or demanding circumstances.",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_7xank",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Cluster 'A' personality disorders are associated with individuals or people who are _____________ in nature.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Suspicious",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Emotional",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Impulsive",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Anxious",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_hn75n",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "ICT stands for :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Innovation and Co-ordination Team",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Information and Communication Technology",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Integrated and Clear Technology",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Inspired and Creative Team",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_jscwh",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is not a component of a spreadsheet ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cell",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Worksheet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Workbook",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Work-area",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_u7upb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "integer",
+      "text": "Name the flagship initiative of the Government of India that is intended to build an ecosystem for the growth of start-up businesses.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Startup India",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_9353q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is not a technique to perform Nauli Kriya ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Vama Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Uttra Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Madhyama Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Paschima Nauli",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_1hwei",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "According to 'Hath Yoga Texts', which of the following is NOT a pranayam ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Anulom-Vilom",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ujjayi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhramari",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Kapalbhati",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_0djvx",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Dharna, Dhyana and Samadhi constitute to form _______.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Antaranga Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Bahirang Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Karm Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Bhakti Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_ayl4y",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Pain, depression, trembling of body and irregular breathing are the major symptoms of _______.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Chittavriti Nirodha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Chittaprasadana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Chittavikshepa",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Low Back Pain",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_wf4yp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following Pranayamas will be recommended to manage Hypertension ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Suryabhedan, Shitali, Bhastrika",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Nadishodhan, Shitali, Bhastrika",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Nadishodhan, Ujjayi, Bhramari",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Shitali, Bhastrika, Bhramari",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_phwsn",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "In the sequence of performing Suryanamaskar, which asana is practised at number 4 & 9 position ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Adhomukh Swanasans",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dandasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhujangasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Ashwa Sanchalanasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_fsu4e",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following asanas is not considered a suitable posture for the practice of pranayama ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Padmasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Gomukhasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Siddhasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Sukhasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_cyk7c",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "In which type of yoga, work is done without attachment to the results ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhakti Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Jnan Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Karma Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hath Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_tzkwv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "One gains the ability to withdraw the senses from the objects and achieve perfect control over the senses, through _________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Dhyana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Niyama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranayama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_mc16q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "In which Parva of Mahabharata is the Bhagvad Gita mentioned ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhishma Parva",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Stri Parva",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Shanti Parva",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Drona Parva",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_i22qb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Cardio Pulmonary Resuscitation (CPR) is a life saving procedure. A well trained person should start CPR with __________ in a minute.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "100 chest compressions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "30 chest compressions followed by 2 rescue breath",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "60 chest compressions followed by 4 rescue breath",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "90 chest compressions",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_lpuvp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Obesity is commonly defined as a Body Mass Index (BMI) of __________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "28 kg/m^2 or lower",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Between 28 to 29 kg/m^2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "30 kg/m^2 or higher",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "30 kg/m^2 or lower",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_ft0ni",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Anil is suffering from cold and cough. Which of the following Yoga practice he should perform to remove excess mucus and impurities inside the nasal cavity ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dhauti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Basti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Neti",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr2_kh7bp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following diet helps in reducing fat, improving immunity and enhancing strength of the body ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Tamasic Diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Rajasic Diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Apathya Food",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Yogic Diet",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_0cnyh",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Micronutrients are comprised of -",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Vitamins and Minerals",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Carbohydrates and Fats",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Protein and Vitamins",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Carbohydrates and Minerals",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_ueg72",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is the characteristic of bad stress ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Motivates",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Anxiety",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Focuses Energy",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Improves Performance",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_rwbwj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Kapalbhati, Kunjal, Agnisara and Nauli are the recommended Shodhankriyas to manage -",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Low Back Pain",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Obesity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hypertension",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_joz09",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following statement is not related to the dietary management of Hypertension ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Avoid fried food",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Avoid high salt content food",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Eat food rich in fibre like vegetables and fruits",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Maintain a healthy life style by doing daily exercise",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_fhbb1",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "In pranayam practice, slow and deep inhalation is called ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Kumbhak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Purak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Rechak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Anulom-Vilom",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_mmmmi",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Patanjali Yogsutra starts with the idea of 'Chittavriti Nirodha' that means -",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Controlling the mind",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mental Laziness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Lack of Enthusiasm",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "False Perception",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_en8oq",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "\"Samatvam Yog Uchate\" this statement is taken from which of the following epic ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Mahabharata",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ramayana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Srimad Bhagwad Gita",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Maha Puran",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_l0h1q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Madhu is suffering from arthritis. She has started yogic practices to manage it. Which of the following is not a Sukshma Vyayam recommended for her ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Griva Sakti Vikasak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Skandh tatha Bahumul Sakti Vikasak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Kati Sakti Vikasak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Buddhi tatha Dhriti Sakti Vikasak",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_w3585",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following asanas are NOT recommended to manage Bronchial Asthma ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Tadasana, Katichakrasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Urdhwahastottanasana, Gomukhasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dhanurasana, Sarvangasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pawanmuktasana, Naukasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_p5hb7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "__________ are the tools which mainly influence annamaya kosha by bringing flexibility, relaxation, toning, strength, balance and general fitness.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Pranayam",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Asanas",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Shuddhikriya",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Sukshma Vyayam",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_suvp7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Identify the preposition in this sentence:\n\"The shop is at the end of the road.\"",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "the",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "of",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "at",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "is",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_bagt7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "integer",
+      "text": "Define the term \"stress\".",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "Stress is a state of mental or emotional strain or tension resulting from adverse or demanding circumstances.",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_4l7in",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is not the part of \"Big Five Factors\" of personality?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Neuroticism",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Openness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Timely",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Agreeableness",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_b07cs",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "How many textboxes does the first slide of Libre Office Impress have by default?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "1",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_acdjk",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "________ is a company that is in the first stage of its operation.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Venture",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Merger",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Startup",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Traditional Business",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_9m3sg",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is not a Green House Gas?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nitrogen",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Methane",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Nitrous oxide",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Carbon dioxide",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_bwnie",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following Kriya improves the eye sight, tones up visual mechanism and helps to calm the mind?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Sheetali",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Neti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Kapalbhati",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Trataka",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_ta148",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Rajiv is suffering from digestive tract related problems. Which of the following Kriya should be practiced to remove toxic material from stomach, liver, urinary bladder, large and the small intestines?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Sutra Neti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Trataka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Yog Mudra",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_ftgy7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Micronutrients are comprised of:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fats and Proteins",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Carbohydrates and Vitamin",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Minerals and Vitamins",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Proteins and Carbohydrates",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_avi2d",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "According to Patanjali Yoga Sutras, enlightening the importance of controlling the mind is ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cittavriti Nirodha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cittavikshepa",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Cittaprasadana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Citta Abhilasha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_kej72",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Cardio-pulmonary resuscitation (CPR) is a life saving procedure. The recommended order of C.A.B. intervention is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardio-Airways-Breathing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cervical-Airways-Breathing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Chest Compression, Airways, Breathing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Circulation, Airflow, Breathing",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_slkeh",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "A combination of excessive calorie consumption and sedentary life style are the primary causes of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Obesity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Low Back Pain",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_apxoy",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following statement is not a condition on which the human body remains healthy ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Adequate nourishment to endocrine glands and other tissues",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Effective removal of waste products",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Proper functioning of all nerve connections",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Thoughtless Awareness",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_bct1t",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is Not a noticeable feature of tamasic diet ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Causes exhaustion and laziness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Individual may experience chronic depression",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Expansion of life span and well-being",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Contains spoiled, unripe and overly processed food",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_7wpal",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Clarity of thoughts, inner freedom, contentment and self confidence are the basis for ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Social wellbeing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Emotional wellbeing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Physical wellbeing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Mental wellbeing",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_7hky0",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "What are the common symptoms of arthritis ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Chest tightness and coughing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Systolic and diastolic pressure elevate above normal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Accumulation of excess fat",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pain, swelling and joint stiffness",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_dpqgn",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "According to Patanjali, Kriya Yoga is classified into three parts. Choose the correct option from the following:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Pranayam, Shoucha, Santosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Tapas, Swadhyaya and Ishwar-pranidhan",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Yama, Niyama, Pranayama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Asana, Pratyahara, Niyama",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_uv23y",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Yogic philosophy views the person as having five Koshas, which surround the divine self or atmaa. Which of the following kosha, relates to energy body?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Annamaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Manomaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranmaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Vijnanmaya kosha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_36h5k",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "This type of meditation is for those who regularly participate in prayer, as it is based on communicating with God.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Movement Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mantra Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Spiritual Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Focused Meditation",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_5hd7a",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Sanjiv admires 'Shrimad Bhagwat Gita' and has full faith in its sacred preaching. The type of yoga highlighted in it as a path to achieve true knowledge about the self is ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhakti Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Karma Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Jnan Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Bahirang Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_7sj2s",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following statement is associated with \"Samatvam Yog Uchate\" - a teaching of Bhagvat Geeta ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Yoga is skill in action",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Practice of equanimity of mind",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Eating healthy and right food",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Cultivation of spirituality",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_1f2uf",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following are helpful in attaining higher level of buddhi?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Dhyana and Jnan Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dhyana and Bhakti Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhakti Yoga and Karma Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Dharna and Jnan Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_6dbf1",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Good intellect, wisdom, higher knowledge and psychic abilities shine out from the innermost sheath, known as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Manomaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Annamaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranmaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Anandmaya Kosha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_ao9t4",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is Not the characteristic feature of good stress?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Motivates",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Anxiety",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Focuses Energy",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Improves performance",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_b91k3",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "If you are not trained and not confident about giving CPR, then provide hands-only CPR until medical help arrives, that means per minute ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "30 chest compressions followed by 2 Rescue breaths.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "50 chest compressions only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "50 chest compressions with 4 Rescue breaths",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "100 chest compressions",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_52q22",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Which of the following is Not a prone line asana?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhujang-asana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Makar-asana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Supt-vajrasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Shalabhasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_x8u44",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "According to yogic philosophy, which of the following is the outer most sheath?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Annamaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Manomaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranmaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Vijnanmay Kosha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_l7cwg",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Maharishi Patanjali precisely explains the effects of mental distraction. Which of the following is Not the symptoms of 'Cittavikshepa'?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Depression",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Blissful state of mind",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Trembling of the body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Irregular breathing",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_kuwtt",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Tarun is obese and wants to reduce body fat. He has started yogic practice. What advise will you give him regarding food?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fill half the stomach with food and half with water",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Fill half the stomach with food, one quarter with water and fourth quarter should be saved for expansion of air",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Fill 3 quarter stomach with food and one quarter with water",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Fill 3 quarter stomach with food and one quarter with air.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kojr3_p1wt7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7kn11r_69o5s",
+      "type": "single",
+      "text": "Hypertension is the elevation of blood pressure above normal. Which of the following is generally accepted as hypertension ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Systolic BP > 120 & Diastolic BP > 60 mmHg.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Systolic BP > 110 & Diastolic BP > 70 mmHg.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Systolic BP > 90 & Diastolic BP > 140 mmHg.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Systolic BP > 140 & Diastolic BP > 90 mmHg.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_sa5sm",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "When did the Government of India launch the National Action Plan on Climate Change to deal with climate change and related issues?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "June 2018",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "June 2008",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "January 2014",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "October 2022",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_jkqfg",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Saumya had a passion for cooking. Once, she met with an accident and became wheelchair-bound. But it did not stop her from pursuing her dreams. She got an internship in a nearby restaurant and learnt to work in the kitchen. After two years, she started her own 'Dabba Service' for 100 people in a nearby office building. Saumya is a/an ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Entrepreneur",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Wage-employed person",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Labourer",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Unskilled worker",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_iapxz",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Ravi underwent regular football training. Despite his constant efforts, he could not succeed and got frustrated. His parents and coaches took the advice of psychologist and observed some behavioural changes. This helped Ravi to continue his practice to win a medal. What type of motivation is this?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Amotivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Intrinsic motivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Extrinsic motivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Cognitive motivation",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_6f5xj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ is a state of feeling upset, annoyed and hopeless.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Obsession",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Emotional",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Self-control",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Stress",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_ss81z",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "From the following, which one is the third stage of active listening?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Receiving",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Understanding",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Evaluating",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Remembering",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_votc1",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The correct order of steps for printing a spreadsheet is :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Click file, select print from drop down or press Ctrl + P, select the printer, range of pages and number of copies and click OK.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Click print from drop down or press Ctrl + P, select number of copies and click OK.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Select the printer, range of pages, number of copies, click file, select print from drop down and click OK.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Click file, select printer and number of copies, select print or press Ctrl + P, click OK.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_jy3ul",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Hari is suffering from blockage of nasal passages. Which one of the following processes is recommended to prevent the onset of sinusitis ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Sheetali",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Tratak",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Jal Neti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Bhramari",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_zas7v",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Sitting with your eyes closed, simply focusing on your breath and trying out different gentle, repetitive flowing movements is ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Mantra Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mindfulness Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Focused Meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Movement Meditation",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_whghw",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The disease, where the airways get narrowed due to exposure to allergens, cold air, or emotional stress and causes symptoms such as wheezing, shortness of breath, chest tightness, etc. is known as:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Obesity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bronchial Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Arthritis",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_ixsvd",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ are the tools, which mainly influence Annamaya Kosha by bringing flexibility, relaxation, strength, balance and general fitness.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Asanas",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pranayama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dhyana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Dharana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_b83r4",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following Sukshma Vyayama is not recommended for arthritis ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Griva-sakti-vikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Skandh-tatha-Bahu-Mula-sakti-vikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Buddhi-tatha-dhriti-shaktivikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Kati-sakti-vikasaka",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_xhriz",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following Kosha represents the energy body?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Annamaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pranamaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Manomaya Kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Vijnanamaya Kosha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_py47b",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following asana is performed in prone line position?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhujangasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Halasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dhanurasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Shalbhasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_g0djj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "In which of the following, the breath is forcefully exhaled through the nostrils by firmly contracting the abdominal muscles after which the inhalation happens naturally?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhastrika",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ujjayi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Kapalabhati",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_apda5",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Yoga Scriptures firmly discourage the habit of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Overeating",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Fasting",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Sattvic diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Mitahara",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_27ucr",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "What is the suggested rate of compression per minute while giving CPR in children?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "150-200 compressions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "100-120 compressions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "75-150 compressions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "130-180 compressions",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_gt6dy",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "According to Patanjali's Yoga Sutra, enlighting the importance of controlling the mind is known as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Yogah Karmasu Kausalam",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Citta Prasadana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Swadhyaya",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Chitta Vritti Nirodha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_6wlvb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Secondary Hypertension occurs due to some underlying diseases. Which of the following is not an example of secondary hypertension ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardiovascular Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Endocrine Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Neurogenic Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Benign Hypertension",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_lzrci",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ are required in large quantities for the maintenance and further growth of the body.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Vitamins",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Minerals",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Macronutrients",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Water",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_jotyp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Due to a sedentary lifestyle, Harshit is suffering from obesity. Which of the following Shodhana Kriyas are not recommended to him for managing obesity?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Kapalbhati",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Kunjal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Sutra Neti",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_w1u12",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Mental health relates to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Structure of the body, weight and height",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Clarity of thought, contentment and self-confidence",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Attitude and behaviour",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Non-violence, help and compassion",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_d7ydm",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Tapas is an act of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Self-observation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Self-awareness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Self-purification",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Self-study",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_vjq8k",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The fundamental principle of spiritual life is AHIMSA-PARMO-DHARMA. This principle teaches us :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Friendship and cooperation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "To nurture authentic contact and communication",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Non-violence in words, thoughts and actions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "To develop all internal and external organs",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_x64mp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Union of the pranic force and mental force is related to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Hatha Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Karma Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Ashtanga Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Gyan Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_y9r63",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ involves focusing the mind on a single object of concentration, beneficial for psychological and spiritual growth.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Samadhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dharana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Niyama",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_wc5j6",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The quote 'sthiram sukham asanam' is described in ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Patanjali Yoga Sutra",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Shrimad Bhagavad Gita",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Hatha Yoga Pradipika",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Shiva Samhita",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_elv8q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Maharishi Patanjali had the ability to withdraw the senses from objects, thus achieving perfect control over the senses. This is known as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Samadhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Yama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Asana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_05fcq",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which special practice is recommended to manage Arthritis ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Spinal exercise",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Setubandhasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Yoga Nidra",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Dhyana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_92oak",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "A universal compression to ventilation ratio of ________ is recommended for adults while giving CPR during emergency.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "15:2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "20:4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "30:2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "20:2",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_8mns5",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Rajni is suffering from Bronchial Asthma. Suggest to her, some foods which should specifically be avoided.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fruits and vegetables",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sprouts and nuts",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Steamed or lightly cooked foods",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Cold foods, ice cream, chocolates",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_5w9vv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The new Biofuel Policy announced by the Government of India on ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "15 August, 2015",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "13 July, 2008",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "10 August, 2018",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "7 October, 2019",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_5r4nj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Nishant's grand father had many health issues due to non-participation in physical activities. He got an idea to start a Yoga Centre for Senior Citizens. Soon 20 people joined his yoga classes. Nishant is a/an ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Entrepreneur",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Wage Employed",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Labourer",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Unskilled Worker",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_44vdt",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "On the basis of Rohit's previous performances he got scholarship to be spent on his athletic training. What kind of motivation is this?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Amotivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cognitive Motivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Intrinsic Motivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Extrinsic Motivation",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_tsq65",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Acronym 'SMART' is used to set goals. What does letter 'S' imply for?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Social",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sacrifices",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Specific",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Seasonal",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_0mn55",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "An employee requested his manager to grant him a short leave. Which of the following statement is a correct and clear request?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Please allow me to reach office at 11 AM as I have an appointment with dentist.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sir, I have an appointment on 11 June 2019, please allow for short leave.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Please allow me to reach late to office as I have an appointment with the dentist.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Please allow me to reach office at 11 AM on Tuesday, 11 June 2019, as I have an appointment with a dentist.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_mnk5j",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "What is correct order of steps for sorting data ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Select all rows and columns, click sort and then select data. Click on Sort Key 1.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Select all rows and columns to be sorted, click on Data, select Sort, click on Sort Key 1 and select total from the drop-down.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Select total from the drop-down, click on data, select sort, select all rows and columns.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Select sort, click on Sort Key 1, select total from the drop-down, select all rows and columns, click on Data.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_0jw89",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Nidhi is suffering from gastric trouble and indigestion. Which of the following Kriya will be beneficial for her?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Kapalbhati",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Neti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dhauti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Tratak",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_bwgl4",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following asana is NOT effective for strengthening the abdominal muscles ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhujangasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Shalabhasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Paschimottanasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Vrikshasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_p2vca",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Wheezing, shortness of breath, chest tightness and coughing are the symptoms of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Arthritis",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Bronchial Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Hypertension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Diabetes",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_90l7q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "According to Yogic Philosophy a person has five koshas, which surround the divine self or the atman. Which of the following kosha helps to evolve better intra-personal and inter personal relationship?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Vijnanamaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Anandmaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Annamaya kosha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pranamaya kosha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_wteto",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following Sukshama Vyayama is NOT recommended to manage arthritis ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Griva-Sakti-Vikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Vaksha-Sthla-Shakti Vikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Skandh-tatha Bahu-Mula Sakti Vikasaka",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Kati-Sakti-Vikasaka",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_gpvkr",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Surya Namaskar, Tratak and Pranayama help to maintain the functions of pineal gland, responsible for ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical Development",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cognitive Development",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Emotional Development",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Social Development",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_rk748",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ is a method for purifying the large intestine either with or without water.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nauli",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Neti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Basti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Dhauti",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_cps4q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Normally, a healthy person should practice asanas and pranayamas everyday for ________ respectively.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "30 minutes; 15 to 20 minutes",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "45 minutes; 15 to 20 minutes",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "30 minutes; 10 to 15 minutes",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "40 minutes; 10 to 20 minutes",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_gtf3a",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ means union of pranic force and mental force.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Kriya Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Hath Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Karma Yoga",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Jnan Yoga",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_267f0",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following are the characteristics of good stress?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Motivates and focusses energy",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Anxiety and Tension",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Decreased Performance",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Mental and Physical problems",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_2a6g7",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Ashtanga Yoga of Patanjali consists of eight limbs. Which of the following limb is not a part of Antaranga Yoga ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Samadhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dhyana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dharana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_odn72",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Trataka is a still-gazing based technique for eyes, that helps to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Improve balance",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cleanse respiratory passage",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Cure sinus and asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Calm mind and remove distraction",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_y80i8",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "With specific reference to micro-nutrients, choose the incorrect statement from the following:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide energy and heat",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Maintain tissues function",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Regulate functions of the body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Comprise of vitamins and minerals.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_d21tq",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Divansh is suffering from obesity. Which of the following yogic management will help him to control over-eating habits and anxiety?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Dhyana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pranayama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Yama and Niyama",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Yognidra",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_uj1qd",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Ahimsa-Parmo-Dharma this principle teaches us non-violence in thoughts, words and actions. We can study these under the goal of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Mental Health",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Spiritual Health",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Social Health",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Physical Health",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_hughm",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ enables an individual to control the urge for materialistic and physical pleasures.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Tapas",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Swadhyaya",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Ishwar Pranidhan",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pranayama",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_a4lqy",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following factors are important for social development ?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Body Systems",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Stress and Anxiety",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Meditation and Mantras",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Behaviour and Communication",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_dc1cu",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ includes food items like Red meat, Alcohol, over-ripe or unripe organic products and fermented food.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Rajasic diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Yogic diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Tamasic diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Balanced diet",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_v70h6",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which of the following asana can NOT be performed in Supine line position?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Ardha Halasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pawanmuktasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Sarvangasana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Makarasana",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_q3goy",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The Bhagwad Gita is a Sanskrit text derived from the Mahabharata epic. The content is in the form of discussion between ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Yudhishthir and Arjun",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Arjun and Shri Krishna",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhishm Pitamah and Bhim",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Shri Krishna and Yudhishthir",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_67rah",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Harshit is facing stress in his business due to lack of resources. Choose the behaviour related effect of stress from the following:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Restlessness and depression",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Lack of motivation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Anger outburst and social withdrawal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Feeling overwhelmed",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_j4swg",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Patanjali Yoga Sutras start with the idea of enlighting the importance of controlling the mind, it is known as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Yogah Karmsu Kaushlam",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cittavrti Nirodha",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Aarogyam Ojas Siddhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Samatvam Yog Uchchayate",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_8b3vt",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Which machine is used to give electric shock in case of cardiac arrest?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Mechanical Ventilator",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Pace Maker",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Automated External defibrillator",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Electrocardiogram",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_obz1n",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Cardio pulmonary resuscitation is a life saving procedure that suggests to place heel of hand over the centre of the person's chest and ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Push straight down 10 cm @ 80 compressions per minute",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Push straight down 15 cm @ 72 compressions per minute",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Push straight down 20 cm @ 60 compressions per minute",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Push straight down 5 cm @ 100 compressions per minute",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_fubfb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "To do any calculation in the spreadsheet, we need to use ________ symbol.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "`+`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "`=`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "`/`",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "`()`",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_mq40q",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Any message is conveyed in the best way when it is conveyed in a ________ way.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Accurate",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Clear",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Concise",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_k3wzi",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Few sources which could inspire and motivate students to achieve goals are :",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Films & Social Media",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Expansive thoughts",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Day dreaming",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Holiday with family & friends",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_i9wyk",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Green Job initiative was launched by ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "UNEP",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "UNESCO",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "CRY",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "WHO",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_8npwv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Entrepreneurship is ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "An art",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A science",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both art and science",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_um9dc",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Personality of an individual depends on ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Family Background",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Educational status",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Behavioral patterns",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_oxu8m",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Neti removes excess mucus and impurities from ________ cavity.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nasal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mouth",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Abdomen",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Thoracic",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_a61xd",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Bad stress causes ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Anxiety",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sleeplessness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Frustration",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_gpin6",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "An obese person must consume ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fat rich diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "High fiber diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Low nutrient diet",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "High Calorie diet",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_oldnp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ channelizes prana in the balanced way.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Shatkarma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Swadhyaya",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Pranayam",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pratyahara",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_wn5aj",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "A balanced diet is very important for ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nourishing the body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Protection from diseases",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Joy and cheerfulness",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_cdiam",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Bhujangasana is an example of ________ asana.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Meditative",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cultural",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Relaxative",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_ewvyb",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ diet is relatable to the expansion of life span.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Sattvik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Tamsik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Rajsik",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_ydmoo",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Who defines yoga as \"yogah cittavriti nirodah\"?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Lord Krishna",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Swami Vivekananda",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Maharishi Patanjali",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Bhagavad Gita",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_o6js0",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Ashtanga Yoga has ________ limbs.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "8",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "6",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "2",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_241yu",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The Annamaya Kosh refers to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Physical body",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mind",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Brain",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Soul",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozek_jz2k4",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Bronchial asthma is the disease of ________ system.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardio",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Respiratory",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Circulatory",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Nervous",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_056m8",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Fluctuations in ________ level is indicative of Hypertension.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "BMI",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Glucose",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Blood pressure",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Infection",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_b3txp",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "________ Yoga is the path of selfless action.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Karma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Jnana",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhakti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hatha",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_jxttv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Sthiram Sukham Asanam has been illustrated in ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Bhagavad Gita",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Patanjali Yog Sutras",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Vedas",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "None of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_0rztk",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "For still gazing, we usually make use of a ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Flower",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Book",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Candle",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pen",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_j9zva",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Yoga scriptures firmly discourage the habit of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Over eating",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Regularly exercising",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Observing meditation",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Controlling the senses",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_9cqdv",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "A ________ life style is generally the cause of ill health.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Active",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Simple",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Sedentary",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Classy",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_zap9o",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Samatvam Yog Uchyate is the practice of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Elasticity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Equality",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Equanimity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Excitability",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_jr4la",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Tamsik food is identified as ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Over ripe and uncooked",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Sour and bitter",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Tasty",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Frozen",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_cz3b1",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "People under chronic stress are more susceptible to ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Viral diseases",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Mental problems",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Emotional disturbances",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_u0zhr",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "Milk and ghee are good examples of ________ food.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nourishing",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Strength building",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Immunity booster",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "All of the above",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_x7qpd",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "During emergency, ________ helps save life of a person.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Making video",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Group Discussions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Panic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "First aid",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_uv1ws",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "In yoga, the cleansing techniques to purify body are called ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Samadhi",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Shatkarma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Bhakti",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Swadhyay",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 1,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mx7kozel_hnrn8",
+      "subject": "Yoga",
+      "categoryId": "cat_mx7knfvq_c2ab8",
+      "type": "single",
+      "text": "The BMI reading of 30 kg/m^2 and above states the risk of ________.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Obesity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Arthritis",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Asthma",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Hypertension",
           "hasImage": false,
           "image": ""
         }
