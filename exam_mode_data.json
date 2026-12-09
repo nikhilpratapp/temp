@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-09T13:04:05.426Z",
+  "publishedAt": "2026-12-09T18:05:00.178Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -110,25 +110,37 @@
       "id": "cat_mx7knfvq_c2ab8",
       "name": "YOGA 2025 boards MCQ",
       "subject": "Yoga",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mxaoxeh9_bog41",
       "name": "2026 Maths CBSE Boards MCQ",
       "subject": "MATHS",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mxap7566_bzol8",
       "name": "2025 Maths CBSE Boards MCQ",
       "subject": "Maths",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mxg4p9vt_k0sib",
       "name": "QFT1",
       "subject": "QFT",
-      "description": ""
+      "description": "",
+      "exam": "JEE",
+      "subExam": "Main",
+      "resourceType": "Tests"
     }
   ],
   "questions": [
