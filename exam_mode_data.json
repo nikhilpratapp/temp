@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-09T18:43:09.436Z",
+  "publishedAt": "2026-12-09T18:45:48.495Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -145,7 +145,7 @@
     {
       "id": "cat_mxaoxeh9_bog41",
       "name": "2026 Maths CBSE Boards MCQ",
-      "subject": "MATHS",
+      "subject": "Mathematics",
       "description": "",
       "exam": "CBSE Boards",
       "subExam": "Class 12",
@@ -154,7 +154,7 @@
     {
       "id": "cat_mxap7566_bzol8",
       "name": "2025 Maths CBSE Boards MCQ",
-      "subject": "Maths",
+      "subject": "Mathematics",
       "description": "",
       "exam": "CBSE Boards",
       "subExam": "Class 12",
