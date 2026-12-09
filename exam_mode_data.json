@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-09T18:29:14.144Z",
+  "publishedAt": "2026-12-09T18:43:09.436Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -49,7 +49,7 @@
       "subject": "Chemistry",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -58,7 +58,7 @@
       "subject": "CHEMISTRY",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -67,7 +67,7 @@
       "subject": "CHEMISTRY",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -76,7 +76,7 @@
       "subject": "Chemistry",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -85,7 +85,7 @@
       "subject": "Computer Science",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -94,7 +94,7 @@
       "subject": "Computer Science",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -103,7 +103,7 @@
       "subject": "Computer Science",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -112,7 +112,7 @@
       "subject": "Computer Science",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -121,7 +121,7 @@
       "subject": "Computer Science",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -130,7 +130,7 @@
       "subject": "Yoga",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -139,7 +139,7 @@
       "subject": "Yoga",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -148,7 +148,7 @@
       "subject": "MATHS",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
@@ -157,7 +157,7 @@
       "subject": "Maths",
       "description": "",
       "exam": "CBSE Boards",
-      "subExam": "Class 12th",
+      "subExam": "Class 12",
       "resourceType": "PYQs"
     },
     {
