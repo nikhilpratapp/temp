@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-09T18:05:00.178Z",
+  "publishedAt": "2026-12-09T18:29:14.144Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -14,7 +14,10 @@
       "id": "cat_mwqc7wgm_h2256",
       "name": "Chem theoretical questions",
       "subject": "Chemistry",
-      "description": ""
+      "description": "",
+      "exam": "JEE",
+      "subExam": "Main",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mwvzuajp_wj8mv",
@@ -41,70 +44,94 @@
       "description": ""
     },
     {
-      "id": "cat_mww2zzml_i5jrq",
-      "name": "School",
-      "subject": "Physics",
-      "description": ""
-    },
-    {
       "id": "cat_mwz0395y_xevo9",
       "name": "Chem 2025 board MCQs",
       "subject": "Chemistry",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mwz0aei5_xq9sz",
       "name": "Chem 2024 board MCQs",
       "subject": "CHEMISTRY",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mwz0fwdl_zlcmb",
       "name": "Chem 2023 board MCQs",
       "subject": "CHEMISTRY",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mwz0p1pn_f6ndy",
       "name": "Chem 2026 boards MCQ",
       "subject": "Chemistry",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx50nipi_pwevl",
       "name": "2024 CS Board MCQ",
       "subject": "Computer Science",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx512cz7_kej31",
       "name": "2025 CS Boards MCQ",
       "subject": "Computer Science",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx513rkg_f9k6j",
       "name": "2026 CS Boards MCQs",
       "subject": "Computer Science",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx51dfcg_wakbw",
       "name": "2023 CS Board MCQs",
       "subject": "Computer Science",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx52brcx_0swym",
       "name": "CS PB 1 KV MCQs all region",
       "subject": "Computer Science",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx7kn11r_69o5s",
       "name": "YOGA 2026 Boards MCQs",
       "subject": "Yoga",
-      "description": ""
+      "description": "",
+      "exam": "CBSE Boards",
+      "subExam": "Class 12th",
+      "resourceType": "PYQs"
     },
     {
       "id": "cat_mx7knfvq_c2ab8",
@@ -46603,7 +46630,7 @@
     {
       "id": "q_mww30exr_5xd4d",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In a region, electric potential varies as $V = 10 - 50x$ ($V$ in volts, $x$ in metres). The electric field in the region is:",
       "hasImage": false,
@@ -46645,7 +46672,7 @@
     {
       "id": "q_mww30exr_kdlyg",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A conducting wire connects two charged metallic spheres A and B of radii $r_1$ and $r_2$ kept very far apart compared to their radii. The ratio of electric fields $(E_A/E_B)$ at their surfaces is:",
       "hasImage": false,
@@ -46687,7 +46714,7 @@
     {
       "id": "q_mww30exs_ufr0t",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A long straight wire of circular cross-section (radius $a$) carries a steady current $I$ uniformly distributed across its cross-section. The magnetic field magnitude at distance $a/2$ from the axis is:",
       "hasImage": false,
@@ -46729,7 +46756,7 @@
     {
       "id": "q_mww30exs_bha1i",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "An electromagnetic wave passes from vacuum into a dielectric medium with relative permittivity $\\varepsilon_r = 3/2$ and relative permeability $\\mu_r = 8/3$. Then its:",
       "hasImage": false,
@@ -46771,7 +46798,7 @@
     {
       "id": "q_mww30exs_lfoyl",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In a series LCR circuit, the voltage across the resistor, capacitor, and inductor is $10\\text{ V}$ each. If the capacitor is short-circuited, the new voltage across the inductor will be:",
       "hasImage": false,
@@ -46813,7 +46840,7 @@
     {
       "id": "q_mww30exs_e0dty",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Two heaters rated $(P_1, V)$ and $(P_2, V)$ are connected in series across a DC source of $V/2$ volts. The power consumed by the combination is:",
       "hasImage": false,
@@ -46855,7 +46882,7 @@
     {
       "id": "q_mww30exs_q32ws",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A concave lens of focal length $10\\text{ cm}$ is cut vertically into two identical plano-concave lenses. The focal length of each lens will be:",
       "hasImage": false,
@@ -46897,7 +46924,7 @@
     {
       "id": "q_mww30exs_wnr5y",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The 'distance of closest approach' of an $\\alpha$-particle is $d$ when moving head-on with velocity $v$ towards a target nucleus. If its velocity is halved, the new distance of closest approach is:",
       "hasImage": false,
@@ -46939,7 +46966,7 @@
     {
       "id": "q_mww30exs_rzzpr",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A straight long wire along the $y$-axis carries a current of $1\\text{ A}$ along the $-y$ direction. The magnetic field at point $(50\\text{ cm}, 0, 0)$ points along:",
       "hasImage": false,
@@ -46981,7 +47008,7 @@
     {
       "id": "q_mww30exs_az433",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A galvanometer of resistance $27\\ \\Omega$ is converted into an ammeter of range $0\\text{--}10\\text{ mA}$ using a $3\\ \\Omega$ shunt. The galvanometer shows full-scale deflection for a current of about:",
       "hasImage": false,
@@ -47023,7 +47050,7 @@
     {
       "id": "q_mww30exs_8b84y",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In Bohr's model of the hydrogen atom, for large values of $n$, the distance between consecutive orbits is proportional to:",
       "hasImage": false,
@@ -47065,7 +47092,7 @@
     {
       "id": "q_mww30exs_nb423",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In an unbiased p-n junction at equilibrium, which statement is true?",
       "hasImage": false,
@@ -47107,7 +47134,7 @@
     {
       "id": "q_mww30exs_av0l0",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** All atoms have a net magnetic moment.\n\n**Reason (R):** A current loop does not always behave as a magnetic dipole.",
       "hasImage": false,
@@ -47149,7 +47176,7 @@
     {
       "id": "q_mww30exs_euvb5",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The mass of a nucleus is less than the sum of the masses of its constituent nucleons.\n\n**Reason (R):** Energy is absorbed when nucleons are bound together to form a nucleus.",
       "hasImage": false,
@@ -47191,7 +47218,7 @@
     {
       "id": "q_mww30exs_14p9f",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** In Bohr's model of the hydrogen atom, energy levels are discrete and quantised.\n\n**Reason (R):** The electrostatic force on the electron provides the necessary centripetal force to revolve around the nucleus.",
       "hasImage": false,
@@ -47233,7 +47260,7 @@
     {
       "id": "q_mww30exs_5msww",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Two electric heaters of power $P_1$ and $P_2$ ($P_2 > P_1$) are joined in series across a DC source of voltage $V$. The power consumed by the combination is less than that consumed by $P_1$ alone across the same source.\n\n**Reason (R):** The power consumed by an electric device across a DC source of voltage $V$ is proportional to its resistance.",
       "hasImage": false,
@@ -47275,7 +47302,7 @@
     {
       "id": "q_mww30exs_8ysug",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Two small identical metallic balls with charges $q$ and $-2q$ are separated by distance $r$ (initial force $F$). They are brought in contact and then separated to distance $r/2$. They will now:",
       "hasImage": false,
@@ -47317,7 +47344,7 @@
     {
       "id": "q_mww30exs_r5kci",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Two wires of the same length and cross-sectional area, made of materials with resistivities $\\rho_1$ and $\\rho_2$, are connected in series. The equivalent resistivity of the combination is:",
       "hasImage": false,
@@ -47359,7 +47386,7 @@
     {
       "id": "q_mww30exs_g791o",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A wire is gradually stretched to increase its length by $100\\%$. The percentage increase in its resistance is:",
       "hasImage": false,
@@ -47401,7 +47428,7 @@
     {
       "id": "q_mww30exs_vkkv3",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A magnet held vertically with its North pole down is dropped along the axis of a closed vertical solenoid on a table. An observer looking down from the top sees:",
       "hasImage": false,
@@ -47443,7 +47470,7 @@
     {
       "id": "q_mww30exs_0idzx",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The magnetic field of a plane EM wave in glass ($n = 1.5$) is $B_y = (2 \\times 10^{-7}\\text{ T})\\sin(\\alpha x + 1.5 \\times 10^{11} t)$ ($x$ in m, $t$ in s). The value of $\\alpha$ is:",
       "hasImage": false,
@@ -47485,7 +47512,7 @@
     {
       "id": "q_mww30exs_gphhh",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The ratio of the amplitude of the electric field to the amplitude of the magnetic field for an EM wave propagating in glass ($n = 1.5$) is:",
       "hasImage": false,
@@ -47527,7 +47554,7 @@
     {
       "id": "q_mww30ext_718qu",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "An AC voltage is given by $v = 14\\sin(314t)\\text{ V}$. Its average value and effective (rms) value over a full cycle are respectively:",
       "hasImage": false,
@@ -47569,7 +47596,7 @@
     {
       "id": "q_mww30ext_6j8gv",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A thin plano-convex lens and a thin equi-concave lens (both glass of index $\\mu$, curvature radius $R$) are placed coaxially in contact. The focal length of the combination is:",
       "hasImage": false,
@@ -47611,7 +47638,7 @@
     {
       "id": "q_mww30ext_5g7tk",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A proton and an $\\alpha$-particle have equal momentum. The ratio of their kinetic energies $(E_p/E_\\alpha)$ and de Broglie wavelengths $(\\lambda_p/\\lambda_\\alpha)$ respectively are:",
       "hasImage": false,
@@ -47653,7 +47680,7 @@
     {
       "id": "q_mww30ext_zextd",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The kinetic energy of a charged particle is increased to four times its initial value. Its de Broglie wavelength will:",
       "hasImage": false,
@@ -47695,7 +47722,7 @@
     {
       "id": "q_mww30ext_0873w",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In Bohr's H-atom model, an electron jumps from $n = 5 \\to 1$ emitting wavelength $\\lambda$. If it jumps from $n = 5 \\to 2$, the emitted wavelength will be:",
       "hasImage": false,
@@ -47737,7 +47764,7 @@
     {
       "id": "q_mww30ext_b7z59",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The process named 'minority carrier injection' in a p-n junction diode occurs during:",
       "hasImage": false,
@@ -47779,7 +47806,7 @@
     {
       "id": "q_mww30ext_v13ie",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The cylindrical soft iron core in a moving coil galvanometer only makes the magnetic field radial and does not affect the strength of the magnetic field.\n\n**Reason (R):** In a moving coil galvanometer, the plane of the coil is always perpendicular to the magnetic field.",
       "hasImage": false,
@@ -47821,7 +47848,7 @@
     {
       "id": "q_mww30ext_d14uy",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** When a ferromagnetic substance is heated to high temperature, it becomes paramagnetic in nature.\n\n**Reason (R):** The disappearance of magnetisation of a ferromagnet is abrupt and not gradual.",
       "hasImage": false,
@@ -47863,7 +47890,7 @@
     {
       "id": "q_mww30ext_1v5ak",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Nuclear forces are always attractive.\n\n**Reason (R):** The nuclear force between protons and neutrons in a nucleus is a weak force.",
       "hasImage": false,
@@ -47905,7 +47932,7 @@
     {
       "id": "q_mww30ext_n33ds",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Photoelectric effect is a spontaneous (instantaneous) phenomenon.\n\n**Reason (R):** According to the wave picture of radiation, an electron would take hours/days to absorb sufficient energy to overcome the work function and escape a metal surface.",
       "hasImage": false,
@@ -47947,7 +47974,7 @@
     {
       "id": "q_mww30ext_r4xet",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A body acquires a charge of $+8.0 \\times 10^{-12}\\text{ C}$. The mass of the body:",
       "hasImage": false,
@@ -47989,7 +48016,7 @@
     {
       "id": "q_mww30ext_vjtpk",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A metal sheet is inserted between the plates of a parallel plate capacitor of capacitance $C$. If the sheet partly occupies the space between the plates, the capacitance:",
       "hasImage": false,
@@ -48031,7 +48058,7 @@
     {
       "id": "q_mww30ext_8etip",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A rectangular coil of area $A$ is kept in a uniform magnetic field $\\vec{B}$ such that the plane of the coil makes an angle $\\alpha$ with $\\vec{B}$. The magnetic flux linked with the coil is:",
       "hasImage": false,
@@ -48073,7 +48100,7 @@
     {
       "id": "q_mww30ext_vb4vy",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A piece of a diamagnetic material, free to move, is placed in a uniform magnetic field. It:",
       "hasImage": false,
@@ -48115,7 +48142,7 @@
     {
       "id": "q_mww30ext_aimft",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A vertically held bar magnet is dropped along the axis of a copper ring having a cut. The acceleration of the falling magnet is:",
       "hasImage": false,
@@ -48157,7 +48184,7 @@
     {
       "id": "q_mww30ext_gsc5n",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "An alternating current is given by $I = I_0 \\cos(100\\pi t)$. The least time the current takes to decrease from its maximum value to zero is:",
       "hasImage": false,
@@ -48199,7 +48226,7 @@
     {
       "id": "q_mww30ext_df2li",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A capacitor and an inductor are connected in series across a variable-frequency AC source. As frequency is increased continuously, the nature of the circuit before and after resonance is:",
       "hasImage": false,
@@ -48241,7 +48268,7 @@
     {
       "id": "q_mww30ext_2l9kp",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Two coherent waves, each of intensity $I_0$, produce an interference pattern on a screen. The average intensity of light on the screen is:",
       "hasImage": false,
@@ -48283,7 +48310,7 @@
     {
       "id": "q_mww30ext_51aet",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A beam of red light and a beam of blue light have equal intensities. Which statement is true?",
       "hasImage": false,
@@ -48325,7 +48352,7 @@
     {
       "id": "q_mww30ext_3be7k",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The work function of a material is $2.21\\text{ eV}$. Which of the following cannot produce photoelectrons from it?",
       "hasImage": false,
@@ -48367,7 +48394,7 @@
     {
       "id": "q_mww30ext_ns2le",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Out of the following transitions in a hydrogen atom, which emits a photon of maximum wavelength?",
       "hasImage": false,
@@ -48409,7 +48436,7 @@
     {
       "id": "q_mww30ext_uitfo",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A germanium crystal is doped at room temperature with a minute quantity of boron. The charge carriers in the doped semiconductor will be:",
       "hasImage": false,
@@ -48451,7 +48478,7 @@
     {
       "id": "q_mww30ext_0eccb",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** A charged particle moves with velocity $\\vec{v}$ in the $x$-$y$ plane making an angle $\\theta$ ($0 < \\theta < \\pi/2$) with the $x$-axis. If a uniform magnetic field is applied along the $y$-axis, the particle moves in a helical path with its axis parallel to the $x$-axis.\n\n**Reason (R):** The magnetic force on a moving charged particle is directed along its velocity.",
       "hasImage": false,
@@ -48493,7 +48520,7 @@
     {
       "id": "q_mww30ext_nq5cb",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** A hole is an apparent free particle with an effective positive electronic charge.\n\n**Reason (R):** A hole is not necessarily a vacancy left behind by an electron in the valence band.",
       "hasImage": false,
@@ -48535,7 +48562,7 @@
     {
       "id": "q_mww30ext_w74cq",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The binding energy per nucleon is practically constant for mass numbers in the range $30 < A < 170$.\n\n**Reason (R):** Nuclear forces between nucleons in the range $30 < A < 170$ are not short-range.",
       "hasImage": false,
@@ -48577,7 +48604,7 @@
     {
       "id": "q_mww30ext_5zjd4",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** An n-type semiconductor is not negatively charged.\n\n**Reason (R):** A neutral pentavalent impurity atom doped in a neutral intrinsic semiconductor donates its fifth unpaired electron to the crystal lattice and becomes a positive donor ion.",
       "hasImage": false,
@@ -48619,7 +48646,7 @@
     {
       "id": "q_mww30ext_bi1uy",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A parallel plate capacitor is charged by a battery, and the battery is then disconnected. If a dielectric slab of constant $K$ is now fully inserted between the plates, the electrostatic energy stored in the capacitor:",
       "hasImage": false,
@@ -48661,7 +48688,7 @@
     {
       "id": "q_mww30ext_gs8if",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A steady current flows through a metallic conductor of non-uniform cross-section. Which of the following quantities remains constant along the conductor?",
       "hasImage": false,
@@ -48703,7 +48730,7 @@
     {
       "id": "q_mww30ext_toxyr",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "If the number of turns in a moving coil galvanometer is doubled (keeping the wire thickness, coil area, $B$, and spring constant the same), then its current sensitivity and voltage sensitivity respectively:",
       "hasImage": false,
@@ -48745,7 +48772,7 @@
     {
       "id": "q_mww30ext_f5hl8",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Which of the following correctly describes the magnetic susceptibility ($\\chi$) of a diamagnetic substance as temperature increases?",
       "hasImage": false,
@@ -48787,7 +48814,7 @@
     {
       "id": "q_mww30ext_tl5hx",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A closely wound long solenoid of self-inductance $L$ is cut into two identical smaller solenoids. The self-inductance of each smaller solenoid is:",
       "hasImage": false,
@@ -48829,7 +48856,7 @@
     {
       "id": "q_mww30ext_1kf6n",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In a series LCR circuit at resonance, if the frequency of the AC source is doubled (keeping peak voltage constant), the current in the circuit:",
       "hasImage": false,
@@ -48871,7 +48898,7 @@
     {
       "id": "q_mww30ext_bn77o",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In a plane electromagnetic wave propagating in vacuum, the ratio of average electric energy density ($u_E$) to average magnetic energy density ($u_B$) is:",
       "hasImage": false,
@@ -48913,7 +48940,7 @@
     {
       "id": "q_mww30ext_8zici",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "Which electromagnetic waves are produced by rapid deceleration of high-speed electrons hitting a heavy metal target, and what is their approximate wavelength range?",
       "hasImage": false,
@@ -48955,7 +48982,7 @@
     {
       "id": "q_mww30ext_dcedo",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A double-convex lens made of glass ($n = 1.5$) is completely immersed in carbon disulphide ($n = 1.65$). The lens will now behave as a:",
       "hasImage": false,
@@ -48997,7 +49024,7 @@
     {
       "id": "q_mww30ext_5i6ad",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "In a single-slit diffraction experiment, if the slit width $a$ is halved while keeping wavelength $\\lambda$ and screen distance $D$ constant, the angular width of the central maximum:",
       "hasImage": false,
@@ -49039,7 +49066,7 @@
     {
       "id": "q_mww30ext_3bxo2",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "The stopping potential ($V_0$) versus frequency ($\\nu$) graphs for two different metals A and B are plotted on the same axes. The two straight lines are always:",
       "hasImage": false,
@@ -49081,7 +49108,7 @@
     {
       "id": "q_mww30ext_ela5g",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "A full-wave rectifier is fed with an AC input of frequency $50\\text{ Hz}$. The fundamental frequency of the pulsating DC output across the load resistor is:",
       "hasImage": false,
@@ -49123,7 +49150,7 @@
     {
       "id": "q_mww30ext_0we7h",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The magnetic susceptibility of a diamagnetic substance is independent of temperature.\n\n**Reason (R):** Diamagnetism is an induced effect caused by the modification of orbital motion of electrons opposing the applied magnetic field, not by thermal alignment of permanent dipoles.",
       "hasImage": false,
@@ -49165,7 +49192,7 @@
     {
       "id": "q_mww30ext_ia8k1",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** During charging of a parallel plate capacitor, a magnetic field exists in the region between the plates even though no conduction current flows through the gap.\n\n**Reason (R):** A time-varying electric flux between the plates gives rise to a displacement current that acts as a source of magnetic field.",
       "hasImage": false,
@@ -49207,7 +49234,7 @@
     {
       "id": "q_mww30exu_tfoip",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** At absolute zero ($0\\text{ K}$), an intrinsic semiconductor behaves as a perfect insulator.\n\n**Reason (R):** At $0\\text{ K}$, all covalent bonds in a pure semiconductor are intact and no free electrons are available in the conduction band.",
       "hasImage": false,
@@ -49249,7 +49276,7 @@
     {
       "id": "q_mww30exu_kwlqv",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The nuclear density is almost constant and independent of mass number $A$ for all nuclei.\n\n**Reason (R):** The radius of a nucleus is directly proportional to its mass number $A$.",
       "hasImage": false,
@@ -49291,7 +49318,7 @@
     {
       "id": "q_mww30exu_0w2mk",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** No work is done in moving a test charge between any two points on the surface of a charged metallic conductor in electrostatic equilibrium.\n\n**Reason (R):** Every point on the surface of a charged conductor in electrostatic equilibrium is at the same electric potential.",
       "hasImage": false,
@@ -49333,7 +49360,7 @@
     {
       "id": "q_mww30exu_kgosm",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** When a dielectric slab is inserted between the plates of a parallel plate capacitor while it remains connected to a battery, the electric field between the plates decreases.\n\n**Reason (R):** Inserting a dielectric slab into a capacitor always reduces the potential difference across its plates.",
       "hasImage": false,
@@ -49375,7 +49402,7 @@
     {
       "id": "q_mww30exu_85rct",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** For a metallic conductor, resistivity increases with an increase in temperature.\n\n**Reason (R):** With an increase in temperature, the number density of free electrons ($n$) in a metal decreases sharply.",
       "hasImage": false,
@@ -49417,7 +49444,7 @@
     {
       "id": "q_mww30exu_j30j0",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The terminal potential difference across a cell can never exceed its emf.\n\n**Reason (R):** The terminal potential difference of a cell is always given by $V = E - Ir$, where $I$ is the current passing through it.",
       "hasImage": false,
@@ -49459,7 +49486,7 @@
     {
       "id": "q_mww30exu_8eyre",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** A uniform magnetic field does zero work on a moving charged particle.\n\n**Reason (R):** The radius of the circular path of a charged particle entering perpendicular to a uniform magnetic field is directly proportional to its linear momentum.",
       "hasImage": false,
@@ -49501,7 +49528,7 @@
     {
       "id": "q_mww30exu_sjxys",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** When a diamagnetic material is placed in an external magnetic field, the magnetic field lines are expelled from it.\n\n**Reason (R):** The relative magnetic permeability ($\\mu_r$) of a diamagnetic material is slightly greater than $1$.",
       "hasImage": false,
@@ -49543,7 +49570,7 @@
     {
       "id": "q_mww30exu_901t2",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Magnetic field lines can intersect each other inside a bar magnet.\n\n**Reason (R):** Inside a bar magnet, magnetic field lines are directed from the North pole to the South pole.",
       "hasImage": false,
@@ -49585,7 +49612,7 @@
     {
       "id": "q_mww30exu_vtazy",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The magnetisation of a paramagnetic sample decreases when its temperature is increased (for the same magnetising field).\n\n**Reason (R):** Paramagnetic materials tend to move from weaker to stronger regions of a non-uniform magnetic field.",
       "hasImage": false,
@@ -49627,7 +49654,7 @@
     {
       "id": "q_mww30exu_mynb1",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** If a copper ring with a small cut in it is moved into a uniform magnetic field perpendicular to its plane, an emf is induced across the cut ends.\n\n**Reason (R):** Induced emf depends on the rate of change of magnetic flux linked with the loop, regardless of whether the loop is closed or open.",
       "hasImage": false,
@@ -49669,7 +49696,7 @@
     {
       "id": "q_mww30exu_wayvz",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** A capacitor blocks steady direct current (DC) but allows alternating current (AC) to pass through.\n\n**Reason (R):** Capacitive reactance is directly proportional to the frequency of the applied voltage.",
       "hasImage": false,
@@ -49711,7 +49738,7 @@
     {
       "id": "q_mww30exu_wi65g",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** In a pure inductive AC circuit, the average power dissipated over a complete cycle is zero.\n\n**Reason (R):** In a pure inductive AC circuit, the current leads the applied voltage by a phase angle of $\\pi/2$.",
       "hasImage": false,
@@ -49753,7 +49780,7 @@
     {
       "id": "q_mww30exu_9sfqu",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** During the charging of a parallel plate capacitor, the displacement current between the plates is equal in magnitude to the conduction current in the connecting wires.\n\n**Reason (R):** Both conduction current and displacement current produce a magnetic field.",
       "hasImage": false,
@@ -49795,7 +49822,7 @@
     {
       "id": "q_mww30exu_dxfnh",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** A charged particle moving with a constant velocity produces electromagnetic waves.\n\n**Reason (R):** Infrared waves have a shorter wavelength than ultraviolet waves.",
       "hasImage": false,
@@ -49837,7 +49864,7 @@
     {
       "id": "q_mww30exu_wxof9",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** In an optical fibre, the refractive index of the core must be greater than the refractive index of the cladding.\n\n**Reason (R):** Total internal reflection occurs only when light travels from an optically rarer medium to an optically denser medium.",
       "hasImage": false,
@@ -49879,7 +49906,7 @@
     {
       "id": "q_mww30exu_4kaks",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Two independent sodium lamps placed close to each other cannot produce a sustained interference pattern on a screen.\n\n**Reason (R):** The phase difference between light waves emitted by two independent sources changes rapidly and randomly with time.",
       "hasImage": false,
@@ -49921,7 +49948,7 @@
     {
       "id": "q_mww30exu_b6c4k",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** In a photoelectric experiment, increasing the intensity of incident light (above threshold frequency) increases the saturation photocurrent.\n\n**Reason (R):** Increasing the intensity of incident light increases the maximum kinetic energy of the emitted photoelectrons.",
       "hasImage": false,
@@ -49963,7 +49990,7 @@
     {
       "id": "q_mww30exu_g5rxm",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The total energy of an electron in a bound orbit of a hydrogen atom is negative.\n\n**Reason (R):** As the electron moves to a higher orbit ($n$ increases), its kinetic energy decreases while its potential energy increases.",
       "hasImage": false,
@@ -50005,7 +50032,7 @@
     {
       "id": "q_mww30exu_xw95z",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** Nuclear fusion reactions require extremely high temperatures (of the order of $10^7\\text{ K}$) to take place.\n\n**Reason (R):** Positively charged light nuclei require very high kinetic energy to overcome the strong electrostatic Coulomb repulsion between them.",
       "hasImage": false,
@@ -50047,7 +50074,7 @@
     {
       "id": "q_mww30exu_jgtp4",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** The electrical conductivity of a pure semiconductor increases with an increase in temperature.\n\n**Reason (R):** With an increase in temperature, the number of thermally generated electron-hole pairs increases exponentially, outweighing the decrease in relaxation time.",
       "hasImage": false,
@@ -50089,7 +50116,7 @@
     {
       "id": "q_mww30exu_698v2",
       "subject": "Physics",
-      "categoryId": "cat_mww2zzml_i5jrq",
+      "categoryId": "cat_phy_elec",
       "type": "single",
       "text": "**Assertion (A):** When a p-n junction diode is reverse biased, both the width of the depletion region and the effective barrier height increase.\n\n**Reason (R):** Under reverse bias, the small reverse saturation current is due to the drift of minority charge carriers across the junction.",
       "hasImage": false,
@@ -157046,7 +157073,7 @@
       "id": "notif_mwz0uasj_fv60f",
       "title": "Please refresh 🔄",
       "body": "Kindly refresh the app by clicking 🔄 for all options",
-      "views": 1,
+      "views": 2,
       "createdAt": "11/27/2026, 7:02:54 PM"
     }
   ]
