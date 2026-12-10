@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-10T07:22:01.337Z",
+  "publishedAt": "2026-12-10T07:23:11.737Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -157705,6 +157705,13 @@
     }
   ],
   "notifications": [
+    {
+      "id": "notif_mxh8cs7i_3pzso",
+      "title": "QFT1 added",
+      "body": "New test has been added refresh  🔄 if not available",
+      "views": 0,
+      "createdAt": "12/10/2026, 12:53:05 PM"
+    },
     {
       "id": "notif_mxh8bavs_4zkr0",
       "title": "Physics formulas and flipcard added",
