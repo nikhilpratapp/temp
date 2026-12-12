@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-10T13:41:14.582Z",
+  "publishedAt": "2026-12-12T05:34:37.082Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -158133,6 +158133,20 @@
       "latex": "B = \\mu_0 n i = \\frac{\\mu_0 N i}{2\\pi r}",
       "vars": "B = magnetic field inside core, \\mu_0 = permeability of free space, n = N/(2\\pi r) = turns per unit length, N = total turns, i = current, r = mean radius of toroid",
       "tip": "Magnetic field is zero both in the open central space (r < R_1) and outside the toroid (r > R_2).",
+      "isCustom": true,
+      "status": "new",
+      "starred": false
+    },
+    {
+      "id": "fc_ohms_law_v_ir",
+      "subject": "Physics",
+      "chapter": "Current Electricity",
+      "title": "Ohm's Law",
+      "prompt": "State Ohm's Law relating voltage, current, and resistance.",
+      "promptLatex": "V = \\text{?}",
+      "latex": "V = IR",
+      "vars": "V: potential difference (V), I: current (A), R: resistance (\\Omega)",
+      "tip": "Valid for ohmic conductors at constant temperature.",
       "isCustom": true,
       "status": "new",
       "starred": false
