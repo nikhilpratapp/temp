@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-12T05:34:37.082Z",
+  "publishedAt": "2026-12-12T06:25:23.717Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -168,6 +168,15 @@
       "exam": "JEE",
       "subExam": "Main",
       "resourceType": "Tests"
+    },
+    {
+      "id": "cat_mxk15lib_dja9p",
+      "name": "chem theoretical",
+      "subject": "Physics",
+      "exam": "JEE",
+      "subExam": "Main",
+      "resourceType": "Practice Sets",
+      "description": ""
     }
   ],
   "questions": [
@@ -156746,6 +156755,2568 @@
       "marks": 4,
       "negativeMarks": 0,
       "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_i4d8j",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following point defects lowers the density of an ionic crystalline solid without affecting its chemical stoichiometry?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Schottky defect",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Frenkel defect",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Metal excess defect",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Interstitial defect",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In a Schottky defect, equal numbers of cations and anions are missing from their lattice sites, which preserves electrical neutrality (stoichiometry) while decreasing the mass per unit volume (density).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_imz8q",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following ionic compounds exhibits both Schottky and Frenkel defects?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{AgBr}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{NaCl}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{CsCl}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{ZnS}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\mathrm{AgBr}$ exhibits both Schottky and Frenkel defects.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_dvi9m",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The appearance of yellow color in $\\mathrm{NaCl}$ crystal upon heating in an atmosphere of sodium vapor is attributed to:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "F-centers (electrons trapped in anion vacancies)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Schottky defect",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Frenkel defect",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Impurity defect",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Excess $\\mathrm{Na}$ atoms deposit on the surface, $\\mathrm{Cl}^-$ ions diffuse to the surface, and electrons occupy the anion vacancies forming F-centers, imparting yellow color.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_j2eo7",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The coordination number of an atom in a face-centered cubic (fcc/ccp) lattice is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "12",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "8",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "6",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In an fcc/ccp lattice, each atom has 12 nearest neighbors.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_pz1yo",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following is a network covalent crystalline solid?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{SiC}$ (Silicon carbide)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{I}_2$ (Iodine)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{P}_4$ (White phosphorus)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Dry ice ($\\mathrm{CO}_2$)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\mathrm{SiC}$ is a covalent network solid, whereas $\\mathrm{I}_2$, $\\mathrm{P}_4$, and dry ice are molecular solids.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_lq128",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements (Molar mass of $\\mathrm{C, H, O, Cl}$ are $12, 1, 16, 35.5\\ \\mathrm{g\\ mol^{-1}}$):<br><b>Statement I:</b> In $30\\%\\ (w/w)$ solution of methanol in $\\mathrm{CCl}_4$ (at $T\\ \\mathrm{K}$), the mole fraction of $\\mathrm{CCl}_4$ is equal to $0.33$.<br><b>Statement II:</b> Mixture of methanol and $\\mathrm{CCl}_4$ shows positive deviation from Raoult's law.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In $100\\ \\mathrm{g}$ solution: $n_{\\mathrm{CH_3OH}} = 30/32 = 0.9375$, $n_{\\mathrm{CCl_4}} = 70/154 \\approx 0.4545$. $x_{\\mathrm{CCl_4}} = 0.4545/(0.9375+0.4545) \\approx 0.33$. Methanol + $\\mathrm{CCl}_4$ breaks H-bonds in methanol, showing positive deviation.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_1ehku",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following statements are NOT correct?<br>A. For water, magnitude of $K_b$ is more than the magnitude of $K_f$.<br>B. The elevation in boiling point of water when a non-volatile solute is added to it is larger in magnitude than depression in freezing point.<br>C. Osmotic pressure measurement is preferred over other colligative properties to determine molar mass of proteins and polymers.<br>D. Benzoic acid dimerises in benzene via hydrogen bonding between two carboxyl groups.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A and B only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A, B and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A, C and D only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "For water, $K_f = 1.86\\ \\mathrm{K\\ kg\\ mol^{-1}} > K_b = 0.52\\ \\mathrm{K\\ kg\\ mol^{-1}}$, so A and B are incorrect. C and D are correct.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_gci6e",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "At $27^\\circ\\mathrm{C}$, $0.1\\ \\mathrm{M}, 1\\ \\mathrm{L}$ $\\mathrm{K_4[Fe(CN)_6]}$ aqueous solution and $0.1\\ \\mathrm{M}, 1\\ \\mathrm{L}$ $\\mathrm{FeCl}_3$ aqueous solution are placed in a container separated by a semi-permeable membrane AB. Assume complete dissociation of both solutes. Which of the following statements is correct?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Blue color is formed on both sides.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ionic solutes in aqueous solution can pass through semi-permeable membrane.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Solution on side 'y' is hypotonic.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "To cause reverse flow of solvent during osmosis, external pressure should be applied to side 'x'.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\mathrm{K_4[Fe(CN)_6]}$ has $i = 5$ ($\\Pi_x = 0.5RT$), whereas $\\mathrm{FeCl_3}$ has $i = 4$ ($\\Pi_y = 0.4RT$). Thus side 'y' is hypotonic.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_k5psz",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> The Henry's law constant $K_H$ is constant with respect to variations in solution's concentration over the range for which the solution is ideally dilute.<br><b>Statement II:</b> $K_H$ does not differ for the same solute in different solvents.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$K_H$ depends on the nature of both the gas and the solvent, as well as temperature. So Statement I is true and Statement II is false.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_68av8",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Consider a solution of $\\mathrm{CO}_2(\\mathrm{g})$ dissolved in water in a closed container. Which one of the following plots correctly represents variation of $\\log(\\text{partial pressure of } \\mathrm{CO}_2)$ [$y$-axis] with $\\log(\\text{mole fraction of } \\mathrm{CO}_2)$ [$x$-axis] at $25^\\circ\\mathrm{C}$?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(C)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(D)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "By Henry's law, $p = K_H x \\implies \\log p = \\log K_H + \\log x$, which is a straight line with slope $+1$ and $y$-intercept $\\log K_H$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_wb447",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "A mixture of ethanol and acetone exhibits positive deviation from Raoult's law because:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Acetone molecules get between ethanol molecules and weaken existing intermolecular hydrogen bonds.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Stronger dipole-dipole interactions form between ethanol and acetone.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both liquids are completely non-polar.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Acetone forms stronger intermolecular hydrogen bonds with ethanol than ethanol-ethanol bonds.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Adding acetone breaks some of the intermolecular H-bonds between ethanol molecules, increasing escaping tendency (positive deviation).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_75js2",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following binary liquid mixtures behaves as an ideal solution?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Benzene and toluene",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ethanol and water",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Chloroform and acetone",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Phenol and aniline",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Benzene and toluene have very similar structures and intermolecular forces, forming an ideal solution.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_oaj3t",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "According to Henry's law, the solubility of a gas in a liquid is inversely related to Henry's constant ($K_H$) such that:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Higher $K_H$ value indicates lower solubility of the gas at a given partial pressure.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Higher $K_H$ value indicates higher solubility of the gas at a given partial pressure.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$K_H$ is completely independent of the nature of the gas.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$K_H$ decreases with increase in temperature.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Since $p = K_H x$, at constant $p$, $x = p/K_H$, so higher $K_H$ means lower solubility.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_879bp",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following equimolar aqueous solutions exhibits the highest boiling point?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$0.1\\ \\mathrm{M}\\ \\mathrm{Al_2(SO_4)_3}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$0.1\\ \\mathrm{M}\\ \\mathrm{BaCl_2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$0.1\\ \\mathrm{M}\\ \\mathrm{NaCl}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$0.1\\ \\mathrm{M}\\ \\text{Glucose}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\Delta T_b \\propto i \\cdot m$. $\\mathrm{Al_2(SO_4)_3}$ has the largest van't Hoff factor ($i = 5$), giving the highest boiling point.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_n8x6z",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "A maximum boiling azeotrope is formed by which of the following binary mixtures?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Nitric acid (68%) and water (32%)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Ethanol (95.5%) and water (4.5%)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Benzene and toluene",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Carbon disulfide and acetone",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Nitric acid (68%) and water (32%) show large negative deviation from Raoult's law and form a maximum boiling azeotrope.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_kkpvx",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given at $298\\ \\mathrm{K}$: $E^\\ominus_{\\mathrm{Fe^{2+}/Fe}} = X\\ \\mathrm{Volt}$; $E^\\ominus_{\\mathrm{Fe^{3+}/Fe}} = Y\\ \\mathrm{Volt}$. The standard potential $E^\\ominus_{\\mathrm{Fe^{3+}/Fe^{2+}}}$ in Volt at $298\\ \\mathrm{K}$ is given by:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$2X - 3Y$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$3Y - 2X$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$3Y + 2X$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$Y + X$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Using $\\Delta G^\\ominus = -nFE^\\ominus$: $1 \\cdot E^\\ominus_{\\mathrm{Fe^{3+}/Fe^{2+}}} = 3Y - 2X$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_79ee3",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given $\\Lambda^\\circ_m(\\mathrm{BaCl_2}) = x_1$, $\\Lambda^\\circ_m(\\mathrm{H_2SO_4}) = x_2$, and $\\Lambda^\\circ_m(\\mathrm{HCl}) = x_3\\ \\mathrm{S\\ cm^2\\ mol^{-1}}$. If the conductivity of a saturated $\\mathrm{BaSO_4}$ solution is $x\\ \\mathrm{S\\ cm^{-1}}$ and degree of dissociation is $\\alpha = \\Lambda_m / \\Lambda^\\circ_m$, then $K_{sp}$ of $\\mathrm{BaSO_4}$ is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{10^6 x^2}{\\alpha^2(x_1 + x_2 - 2x_3)^2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{x^2}{(x_1 + x_2 - 2x_3)^2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{\\alpha^2(x_1 + x_2 - 2x_3)^2}{10^6 x^2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{x^2}{(x_1 + x_2 + 2x_3)^2}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\Lambda^\\circ_m(\\mathrm{BaSO_4}) = x_1 + x_2 - 2x_3$. Solubility $S = \\frac{1000 x}{\\Lambda_m} = \\frac{1000 x}{\\alpha \\Lambda^\\circ_m}$, so $K_{sp} = S^2 = \\frac{10^6 x^2}{\\alpha^2(x_1 + x_2 - 2x_3)^2}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_qrnm1",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "An electrochemical cell is constructed using half-cells $\\mathrm{Fe(OH)_2(s) + 2e^- \\to Fe(s) + 2OH^-(aq)}$ ($E^\\ominus = -0.88\\ \\mathrm{V}$) and $\\mathrm{AgBr(s) + e^- \\to Ag(s) + Br^-(aq)}$ ($E^\\ominus = +0.07\\ \\mathrm{V}$). Which of the following options is correct?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Overall spontaneous reaction: $\\mathrm{Fe(s) + 2OH^-(aq) + 2AgBr(s) \\rightleftharpoons Fe(OH)_2(s) + 2Ag(s) + 2Br^-(aq)}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$E^\\ominus_{\\text{cell}} = -0.95\\ \\mathrm{V}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{Fe}$ is reduced in the electrochemical cell",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$E^\\ominus_{\\text{cell}}$ is an extensive property",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$E^\\ominus_{\\text{cell}} = 0.07 - (-0.88) = +0.95\\ \\mathrm{V} > 0$, so $\\mathrm{Fe}$ is oxidized at the anode and $\\mathrm{AgBr}$ is reduced at the cathode.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_650ss",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Consider the concentration cell shown below where a metal electrode ($\\mathrm{M}$) undergoes $\\mathrm{M \\to M^+ + e^-}$ with cation concentrations $c_1$ and $c_2$. Which statement is correct for generating a positive cell potential?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "If $c_1$ is present at cathode, then $c_1 < c_2$.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "If $c_1$ is present at anode, then $c_1 = c_2$.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "If $c_1$ is present at anode, then $c_1 > c_2$.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "If $c_1$ is present at cathode, then $c_1 > c_2$.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "For a cation concentration cell, $E_{\\text{cell}} = \\frac{RT}{F} \\ln\\left(\\frac{c_{\\text{cathode}}}{c_{\\text{anode}}}\\right) > 0 \\implies c_{\\text{cathode}} > c_{\\text{anode}}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_he7f8",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "In a lead-acid storage battery, the chemical reaction occurring at the cathode during discharging is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{PbO_2(s) + SO_4^{2-}(aq) + 4H^+(aq) + 2e^- \\to PbSO_4(s) + 2H_2O(l)}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{Pb(s) + SO_4^{2-}(aq) \\to PbSO_4(s) + 2e^-}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{PbSO_4(s) + 2e^- \\to Pb(s) + SO_4^{2-}(aq)}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{PbSO_4(s) + 2H_2O(l) \\to PbO_2(s) + SO_4^{2-}(aq) + 4H^+(aq) + 2e^-}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "During discharging, $\\mathrm{PbO_2}$ acts as the cathode and is reduced to $\\mathrm{PbSO_4}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_6lpvf",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The primary function of a salt bridge in a galvanic cell is to:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Maintain electrical neutrality of the electrolyte solutions in both half-cells.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Increase the cell potential to maximum possible value.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Allow rapid mixing of the two electrolytes.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Prevent the flow of current in the external circuit.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "A salt bridge completes the internal circuit and maintains electrical neutrality in both half-cells.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_28qxp",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "According to Kohlrausch's law of independent migration of ions, the limiting molar conductivity of an electrolyte $\\mathrm{A_x B_y}$ is expressed as:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\Lambda^\\circ_m = x\\lambda^\\circ_+ + y\\lambda^\\circ_-$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\Lambda^\\circ_m = y\\lambda^\\circ_+ + x\\lambda^\\circ_-$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\Lambda^\\circ_m = \\lambda^\\circ_+ + \\lambda^\\circ_-$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\Lambda^\\circ_m = \\frac{x}{y}\\lambda^\\circ_+ + \\frac{y}{x}\\lambda^\\circ_-$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\mathrm{A_x B_y}$ dissociates into $x$ cations and $y$ anions, so $\\Lambda^\\circ_m = x\\lambda^\\circ_+ + y\\lambda^\\circ_-$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_gxc7c",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "During the electrolysis of aqueous $\\mathrm{NaCl}$ solution using inert platinum electrodes, the products liberated at the cathode and anode respectively are:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{H_2}$ and $\\mathrm{Cl_2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{Na}$ and $\\mathrm{Cl_2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{H_2}$ and $\\mathrm{O_2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{Na}$ and $\\mathrm{O_2}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "At the cathode, water is reduced to $\\mathrm{H_2(g)}$; at the anode, $\\mathrm{Cl^-}$ is oxidized to $\\mathrm{Cl_2(g)}$ due to overpotential of $\\mathrm{O_2}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_gik2h",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The rusting of iron is accelerated by the presence of:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{H^+}$ ions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{OH^-}$ ions",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dry nitrogen",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Pure distilled water in absence of air",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Acidic medium ($\\mathrm{H^+}$ ions) accelerates the electrochemical corrosion (rusting) of iron.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_y3m18",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements ($R = 8.314\\ \\mathrm{J\\ K^{-1}\\ mol^{-1}}$, $1\\ \\mathrm{cal} = 4.2\\ \\mathrm{J}$):<br><b>Statement I:</b> When $E_a = 12.6\\ \\mathrm{kcal/mol}$, the room temperature rate constant is doubled by a $10^\\circ\\mathrm{C}$ increase in temperature ($298\\ \\mathrm{K}$ to $308\\ \\mathrm{K}$).<br><b>Statement II:</b> For a first order reaction $\\mathrm{A \\to B}$, the plot of $t_{1/2}$ vs $[\\mathrm{A}]_0$ is as shown below:",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\ln(k_2/k_1) = \\frac{12.6 \\times 4200}{8.314}\\left(\\frac{10}{298 \\times 308}\\right) \\approx 0.693 \\implies k_2/k_1 \\approx 2$. For a first-order reaction, $t_{1/2}$ is independent of $[\\mathrm{A}]_0$ (horizontal line).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_obs8l",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "For a first-order gas phase reaction $\\mathrm{A(g) \\to B(g) + C(g)}$, if $p_i$ is the initial pressure of gas $\\mathrm{A}$ and $p_t$ is the total pressure of the reaction mixture at time $t$, the expression for rate constant ($k$) is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{1}{t} \\ln\\left(\\frac{p_i}{2p_i - p_t}\\right)$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{1}{t} \\ln\\left(\\frac{2p_i}{p_i - p_t}\\right)$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{1}{t} \\ln\\left(\\frac{p_i}{3p_i - 2p_t}\\right)$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{t} \\ln\\left(\\frac{3p_i}{4p_i - p_t}\\right)$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$p_t = (p_i - x) + x + x = p_i + x \\implies x = p_t - p_i$. Thus $p_A = p_i - x = 2p_i - p_t$, giving $k = \\frac{1}{t}\\ln\\left(\\frac{p_i}{2p_i - p_t}\\right)$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_wrhdf",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Consider the given graph showing variation of reactant concentration $[\\mathrm{R}]$ with time for three reactions 1, 2, and 3 started with identical $[\\mathrm{R}]_0$. Which statement is correct?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "The order of all the three reactions is same.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "The rate constant of reaction 3 is larger than that of reaction 2 if the order of reaction is same for both.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "The SI unit of rate constant of reaction 1 is $\\mathrm{s^{-1}}$.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Thermal decomposition of $\\mathrm{HI}$ on gold surface is an example of reaction 2.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Reaction 3 decays faster than reaction 2, so if both have the same order, $k_3 > k_2$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_8tys9",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "$t_{100\\%}$ is the time required for $100\\%$ completion of a reaction while $t_{1/2}$ is the half-life. Which option correctly represents the relation between $t_{100\\%}$ and $t_{1/2}$ for zero and first order reactions respectively?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$t_{100\\%} = (t_{1/2})\\sqrt{2}$ and $t_{100\\%} = (t_{1/2})e^{-\\infty}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$t_{100\\%} = 2t_{1/2}$ and $t_{100\\%} = (t_{1/2})\\infty$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$t_{100\\%} = 2t_{1/2}$ and $t_{100\\%} = (2t_{1/2})\\sqrt{2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$t_{100\\%} = (t_{1/2})\\infty$ and $t_{100\\%} = 2t_{1/2}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "For zero-order, $t_{100\\%} = [A]_0/k = 2t_{1/2}$. For first-order, $t_{100\\%} \\to \\infty$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_4bisv",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "For a first-order reaction $\\mathrm{A \\to Product}$, three sets of experiments were performed under identical conditions:<br>Run 1: $100\\ \\mathrm{mL}$ of $10\\ \\mathrm{M}$ solution of A<br>Run 2: $200\\ \\mathrm{mL}$ of $10\\ \\mathrm{M}$ solution of A<br>Run 3: $100\\ \\mathrm{mL}$ of $10\\ \\mathrm{M}$ solution of A + $100\\ \\mathrm{mL}$ of $\\mathrm{H_2O}$ added.<br>The correct variation of initial rate of reaction is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Run 3 < Run 1 = Run 2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Run 1 = Run 2 = Run 3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Run 1 < Run 2 < Run 3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Run 3 < Run 1 < Run 2",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Initial rate $= k[\\mathrm{A}]_0$. Run 1 and Run 2 both have $[\\mathrm{A}]_0 = 10\\ \\mathrm{M}$, while Run 3 is diluted to $5\\ \\mathrm{M}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_1vns4",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "$\\mathrm{A \\to D}$ is an overall endothermic reaction occurring in three elementary steps: (i) $\\mathrm{A \\to B}$ ($\\Delta H_i = +\\text{ve}$), (ii) $\\mathrm{B \\to C}$ ($\\Delta H_{ii} = -\\text{ve}$), (iii) $\\mathrm{C \\to D}$ ($\\Delta H_{iii} = -\\text{ve}$). Which potential energy ($y$-axis) vs reaction coordinate ($x$-axis) profile correctly represents $\\mathrm{A \\to D}$?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(C)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(D)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Overall endothermic means $E_D > E_A$; $\\mathrm{A \\to B}$ is endothermic ($E_B > E_A$), then $\\mathrm{B \\to C}$ and $\\mathrm{C \\to D}$ are exothermic ($E_B > E_C > E_D$).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16164_37p94",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following statements regarding the molecularity of a chemical reaction is INCORRECT?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Molecularity can be zero, fractional, or negative.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Molecularity is defined only for elementary reactions.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Molecularity cannot exceed three for elementary reactions.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Molecularity is deduced from the proposed reaction mechanism.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Molecularity is always a positive integer (1, 2, or 3) and can never be zero, fractional, or negative.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_08gil",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The unit of the rate constant ($k$) for a pseudo-first-order reaction is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{s^{-1}}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{mol\\ L^{-1}\\ s^{-1}}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{L\\ mol^{-1}\\ s^{-1}}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{L^2\\ mol^{-2}\\ s^{-1}}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "A pseudo-first-order reaction obeys first-order kinetics, so its rate constant has units of $\\mathrm{s^{-1}}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_4jd48",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "According to the Arrhenius equation $k = Ae^{-E_a/RT}$, the plot of $\\ln k$ versus $1/T$ yields a straight line whose slope is equal to:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\frac{E_a}{R}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$+\\frac{E_a}{R}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$-\\frac{E_a}{2.303}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$+\\frac{R}{E_a}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$\\ln k = \\ln A - \\frac{E_a}{R}\\left(\\frac{1}{T}\\right)$, so the slope is $-E_a/R$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_08vrl",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "A positive catalyst increases the rate of a chemical reaction primarily by:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Providing an alternative reaction pathway having lower activation energy.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Decreasing the enthalpy of reaction ($\\Delta H$).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Increasing the collision frequency of reactant molecules without changing $E_a$.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Increasing the standard Gibbs free energy change ($\\Delta G^\\circ$).",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "A positive catalyst lowers the activation energy ($E_a$) by providing an alternative pathway.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_vr3ku",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "For a zero-order chemical reaction, the half-life period ($t_{1/2}$) is directly proportional to:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Initial concentration $[\\mathrm{A}]_0$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$[\\mathrm{A}]_0^2$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$[\\mathrm{A}]_0^{-1}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Independent of $[\\mathrm{A}]_0$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "For a zero-order reaction, $t_{1/2} = \\frac{[\\mathrm{A}]_0}{2k} \\propto [\\mathrm{A}]_0$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_51w3f",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following characteristics distinguishes chemisorption from physisorption?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Chemisorption is irreversible and highly specific in nature.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Chemisorption forms multimolecular layers.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Chemisorption has low enthalpy of adsorption ($20 - 40\\ \\mathrm{kJ\\ mol^{-1}}$).",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Chemisorption decreases monotonically with increasing temperature at all temperatures.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Chemisorption involves chemical bond formation, so it is irreversible, highly specific, and forms a unimolecular layer.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_tt569",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> 1,2,3-Trihydroxypropane (glycerol) can be separated from water by simple distillation.<br><b>Statement II:</b> An azeotropic mixture cannot be separated by fractional distillation.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Glycerol ($290^\\circ\\mathrm{C}$) and water ($100^\\circ\\mathrm{C}$) have a large boiling point difference, so they can be separated by simple distillation. Azeotropes boil at constant composition and cannot be separated by fractional distillation.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_zhvhb",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "In IUPAC nomenclature, the correct order of decreasing priority of functional groups is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\mathrm{CONH_2}, >\\mathrm{C=O}, -\\mathrm{CHO}, -\\mathrm{NH_2}, -\\mathrm{C\\equiv C-}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$-\\mathrm{CONH_2}, -\\mathrm{COOCH_3}, -\\mathrm{CHO}, -\\mathrm{NH_2}, -\\mathrm{OH}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$-\\mathrm{CONH_2}, -\\mathrm{CHO}, >\\mathrm{C=O}, -\\mathrm{NH_2}, -\\mathrm{C\\equiv C-}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$-\\mathrm{CONH_2}, -\\mathrm{CHO}, -\\mathrm{CN}, -\\mathrm{NH_2}, -\\mathrm{C\\equiv C-}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "IUPAC priority order: $-\\mathrm{CONH_2} > -\\mathrm{CHO} > >\\mathrm{C=O} > -\\mathrm{NH_2} > -\\mathrm{C\\equiv C-}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_vltmr",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The cyclic cations having the same number of hyperconjugative hydrogen atoms are:",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A and B only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A, C and D",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B and C only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Count the $\\alpha$-hydrogens adjacent to the carbocation center in each cyclic structure.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_c3ee3",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Identify the correct statements: The presence of $-\\mathrm{NO_2}$ group in a benzene ring:<br>A. activates the ring towards electrophilic substitutions.<br>B. deactivates the ring towards electrophilic substitutions.<br>C. activates the ring towards nucleophilic substitutions.<br>D. deactivates the ring towards nucleophilic substitutions.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A, D",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "C, A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "B, C",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B, D",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "The electron-withdrawing $-\\mathrm{NO_2}$ group deactivates the benzene ring towards electrophilic substitution (B) and activates it towards nucleophilic aromatic substitution (C).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_v1vmp",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Arrange the following carbanions in decreasing order of stability:<br>I. $p\\text{-Br}-\\mathrm{C_6H_4}-\\stackrel{\\ominus}{\\mathrm{C}}\\mathrm{H_2}$<br>II. $\\mathrm{C_6H_5}-\\stackrel{\\ominus}{\\mathrm{C}}\\mathrm{H_2}$<br>III. $p\\text{-CH_3O}-\\mathrm{C_6H_4}-\\stackrel{\\ominus}{\\mathrm{C}}\\mathrm{H_2}$<br>IV. $p\\text{-CHO}-\\mathrm{C_6H_4}-\\stackrel{\\ominus}{\\mathrm{C}}\\mathrm{H_2}$<br>V. $p\\text{-CH_3}-\\mathrm{C_6H_4}-\\stackrel{\\ominus}{\\mathrm{C}}\\mathrm{H_2}$",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{IV > I > II > V > III}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{I > IV > II > V > III}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{IV > II > I > III > V}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{I > II > IV > V > III}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Electron-withdrawing groups ($-\\mathrm{CHO} > -\\mathrm{Br}$) stabilize carbanions, while electron-donating groups ($-\\mathrm{CH_3} < -\\mathrm{OCH_3}$) destabilize them.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_c6joe",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> $(\\mathrm{CH_3})_3\\mathrm{C}^\\oplus$ is more stable than $\\mathrm{CH_3^\\oplus}$ as nine hyperconjugation interactions are possible in $(\\mathrm{CH_3})_3\\mathrm{C}^\\oplus$.<br><b>Statement II:</b> $\\mathrm{CH_3^\\oplus}$ is less stable than $(\\mathrm{CH_3})_3\\mathrm{C}^\\oplus$ as only three hyperconjugation interactions are possible in $\\mathrm{CH_3^\\oplus}$.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$(\\mathrm{CH_3})_3\\mathrm{C}^\\oplus$ has 9 $\\alpha$-H atoms (9 hyperconjugation interactions), whereas $\\mathrm{CH_3^\\oplus}$ has 0 $\\alpha$-H atoms (no hyperconjugation).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_ktdoe",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The correct order of stability of the following carbocations is:<br>(I) $(\\mathrm{CH_3})_3\\mathrm{C}^+$ &nbsp; (II) $(\\mathrm{CH_3})_2\\mathrm{CH}^+$ &nbsp; (III) $\\mathrm{CH_3CH_2^+}$ &nbsp; (IV) $\\mathrm{CH_3^+}$",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{I > II > III > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{IV > III > II > I}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{I > III > II > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{II > I > III > IV}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Carbocation stability follows $3^\\circ > 2^\\circ > 1^\\circ > \\mathrm{CH_3^+}$ due to $+I$ effect and hyperconjugation.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_qnc5e",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following cyclic species fulfills Hückel's rule of aromaticity ($(4n+2)\\pi$ electrons)?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Cyclopentadienyl anion",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Cycloheptatrienyl anion",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Cyclobutadiene",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Cyclooctatetraene",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Cyclopentadienyl anion is planar, cyclic, conjugated, and has $6\\pi$ electrons ($n = 1$ in $4n+2$).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_rm751",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The correct order of acidic strength of the following substituted phenols is:<br>(I) $p$-nitrophenol &nbsp; (II) $m$-nitrophenol &nbsp; (III) $o$-nitrophenol &nbsp; (IV) phenol",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{I > III > II > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{III > I > II > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{I > II > III > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{IV > II > III > I}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "$p$-nitrophenol is slightly more acidic than $o$-nitrophenol (due to intramolecular H-bonding in $o$-nitrophenol), followed by $m$-nitrophenol and phenol.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_eqr71",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> Hyperconjugation is a permanent electronic displacement effect involving $\\sigma$-electrons of $\\mathrm{C-H}$ bonds adjacent to an unsaturated system.<br><b>Statement II:</b> The stability of alkenes increases with the number of $\\alpha$-hydrogen atoms due to hyperconjugation.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are correct.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are incorrect.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is correct but Statement II is incorrect.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is incorrect but Statement II is correct.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Both statements accurately describe hyperconjugation and its effect on alkene stability.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_a10fv",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Which of the following statements correctly defines a pair of enantiomers?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Non-superimposable mirror images of each other possessing opposite optical rotation.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Superimposable mirror images having an internal plane of symmetry.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Stereoisomers that are not mirror images of each other.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Constitutional isomers having identical empirical formulas.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Enantiomers are non-superimposable mirror images that rotate plane-polarized light by equal magnitudes in opposite directions.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_y92ld",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Keto-enol tautomerism is NOT exhibited by which of the following compounds?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Benzophenone",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Acetophenone",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Acetoacetic ester",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Acetone",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Benzophenone ($\\mathrm{Ph_2C=O}$) has no $\\alpha$-hydrogen atoms, so it cannot exhibit keto-enol tautomerism.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_1smqt",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The major product of which of the following reactions is NOT obtained by a carbocation rearrangement reaction?",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(C)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(D)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In reaction (B), dehydration of the alcohol proceeds directly without needing a carbocation rearrangement to form the major alkene.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_nxtyt",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "$n$-Butane on monochlorination under photochemical condition gives an optically active compound 'P'. 'P' on further monochlorination gives dichloro compounds. The number of constitutionally/configurationally distinct dichloro compounds obtained (ignoring stereoisomers, i.e., structural isomers only) is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "3",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "5",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "6",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "'P' is 2-chlorobutane. Further monochlorination at C1, C2, C3, and C4 gives 4 structural isomers: 1,2-dichlorobutane, 2,2-dichlorobutane, 2,3-dichlorobutane, and 1,3-dichlorobutane.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_u13w6",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> Methane can be prepared by decarboxylation of sodium ethanoate, Kolbe's electrolysis of sodium acetate, and reaction of $\\mathrm{CH_3MgBr}$ with water.<br><b>Statement II:</b> Methane cannot be prepared by reduction of unsaturated hydrocarbons or by Wurtz reaction.<br>In the light of the above statements, choose the correct answer:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both Statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Kolbe's electrolysis of sodium acetate gives ethane, not methane (so Statement I is false). Methane cannot be made by Wurtz reaction or reduction of alkenes/alkynes (Statement II is true).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_qhb2m",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "'P' is a hydrocarbon of molecular formula $\\mathrm{C_8H_{14}}$. Upon ozonolysis, 'P' forms 'Q'. 'Q' on treatment with alkali under reflux condition produces 'R', which on treatment with $\\mathrm{I_2/NaOH}$ followed by acidification gives 'S' shown below. The correct structure of 'P' is:",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(C)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(D)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Working backwards from the iodoform/acidification product 'S', 'R' is an $\\alpha,\\beta$-unsaturated methyl ketone formed by intramolecular aldol condensation of 'Q', which comes from ozonolysis of 'P' (A).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_cp4yg",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "For the following Friedel–Crafts alkylation reaction, which of the statements are correct?<br>A. Major product is $n$-propylbenzene.<br>B. Isopropyl carbocation intermediate is also generated.<br>C. Multiple substitution is inevitable.<br>D. Introducing electron-donating substituent on benzene will not produce any alkylbenzene.",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "B and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B and D only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "1-Chloropropane with $\\mathrm{AlCl_3}$ rearranges to the more stable isopropyl carbocation (B), and polyalkylation (C) occurs because the alkyl group activates the ring.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_fgywf",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The reactions which produce an alcohol as the major organic product are:<br>A. $\\mathrm{CH_4 + O_2 \\xrightarrow{Mo_2O_3, \\Delta}}$<br>B. $\\mathrm{2CH_3CH_3 + 3O_2 \\xrightarrow{(CH_3COO)_2Mn, \\Delta}}$<br>C. $\\mathrm{(CH_3)_3CH \\xrightarrow{KMnO_4}}$<br>D. $\\mathrm{2CH_4 + O_2 \\xrightarrow{Cu/523\\ K/100\\ atm}}$<br>E. $\\mathrm{CH_3-CH=CH-CH_3 \\xrightarrow{KMnO_4/H^+}}$",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "C and D Only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A and D Only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A, C and E Only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B, D and E Only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "C gives $(\\mathrm{CH_3})_3\\mathrm{COH}$ and D gives $\\mathrm{CH_3OH}$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_xk6jl",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Given below are two statements:<br><b>Statement I:</b> Benzene is nitrated to give nitrobenzene, which on further treatment with $\\mathrm{CH_3COCl/AlCl_3}$ will give $m$-nitroacetophenone.<br><b>Statement II:</b> $-\\mathrm{NO_2}$ group is a $m$-directing and strongly deactivating group.",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement I is correct but Statement II is incorrect.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Statement I is incorrect but Statement II is correct.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both Statement I and Statement II are incorrect.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Both Statement I and Statement II are correct.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Nitrobenzene does not undergo Friedel–Crafts acylation because $-\\mathrm{NO_2}$ is strongly deactivating (Statement I is incorrect, Statement II is correct).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_w9tac",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Arrange the following alkenes I, II, III and IV in decreasing order of stability:",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{III > II > I > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{I > III > IV > II}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{I > III > II > IV}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{III > I > II > IV}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Alkene stability increases with the number of $\\alpha$-hydrogens (hyperconjugation) and trans > cis.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_v79ko",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Identify the major product (P) in the following reaction sequence:",
+      "hasImage": true,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(C)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(D)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Follow the stereospecific/regioselective steps in the reaction sequence to obtain product (A).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_xn4b3",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The major organic product formed when propene reacts with $\\mathrm{HBr}$ in the presence of benzoyl peroxide is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "1-Bromopropane",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "2-Bromopropane",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "1,2-Dibromopropane",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "2,2-Dibromopropane",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In the presence of peroxide (Kharasch effect), $\\mathrm{HBr}$ adds to propene via a free-radical mechanism giving the anti-Markovnikov product, 1-bromopropane.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_j9kd5",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The dihedral angle between the two $\\mathrm{C-H}$ bonds in the staggered conformation of ethane is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$60^\\circ$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$0^\\circ$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$120^\\circ$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$180^\\circ$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "In the staggered conformation of ethane, the dihedral angle between adjacent $\\mathrm{C-H}$ bonds on the two carbons is $60^\\circ$.",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_mpxsy",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "Ozonolysis of 2,3-dimethylbut-2-ene followed by reductive workup with $\\mathrm{Zn/H_2O}$ yields exclusively:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Propan-2-one (acetone)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Propanal and ethanal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Butan-2-one and methanal",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Ethanoic acid and propanoic acid",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Cleavage of the symmetric alkene $(\\mathrm{CH_3})_2\\mathrm{C=C(CH_3)_2}$ gives 2 moles of acetone (propan-2-one).",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_mxk16165_454hm",
+      "subject": "Chemistry",
+      "categoryId": "cat_mxk15lib_dja9p",
+      "type": "single",
+      "text": "The acidic nature of the terminal hydrogen atom in ethyne is experimentally demonstrated by its reaction with:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\mathrm{NaNH_2}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "$\\mathrm{NaOH}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "$\\mathrm{NaHCO_3}$",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "$\\mathrm{Na_2CO_3}$",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "Ethyne reacts with the strong base $\\mathrm{NaNH_2}$ to form sodium acetylide and $\\mathrm{NH_3}$, demonstrating its acidic terminal hydrogen.",
       "saved": false,
       "done": false
     }
