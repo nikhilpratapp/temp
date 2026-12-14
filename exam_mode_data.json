@@ -1,7 +1,7 @@
 {
   "app": "EXAM_MODE_CLOUD",
   "version": 1,
-  "publishedAt": "2026-12-14T09:22:33.558879Z",
+  "publishedAt": "2026-12-14T09:24:38.587921Z",
   "adminAuthHash": "1188e509c1f772888ca43df931791aac7b6da4819b2549d6e239bf646773425c",
   "categories": [
     {
@@ -186188,6 +186188,1531 @@
         }
       ],
       "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_c1ef6fe62aaf",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q251.\nJEE Main 2024 (01 Feb Shift 2)\nMatch List - I with List - II.\nList - I Compound | List-II Use\n(a) Carbon tetrachloride (I) Paint remover\n(b) Methylene chloride (II) Refrigerators and air conditioners\n(c) DDT (III) Fire extinguisher\n(d) Freons (IV) Non Biodegradable insecticide\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)-(I), (B), (II), (C)-(III), (D)-(IV)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(A)-(III), (B)-(I), (C)-(IV), (D)-( II)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(A)-( II), (B)-(III), (C)-(I), (D)-(IV)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_e2780a4cb85d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q252.\nJEE Main 2023 (31 Jan Shift 2)\nThe Lewis acid character of boron tri halides follows the order:\n(1)BCl₃ > BF₃ > BBr₃ > Bl₃ (2)Bl₃ > BBr₃ > BCl₃ > BF₃\n(3)BBr₃ > Bl₃ > BCl₃ > BF₃ (4)BF₃ > BCl₃ > BBr₃ > Bl₃",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "2",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_29a641c24ce5",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q253.\nJEE Main 2023 (06 Apr Shift 2)\nStructures of BeCl₂ in solid state, vapour phase and at very high temperature respectively are:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Monomeric, Dimeric, Polymeric",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Dimeric, Polymeric, Monomeric",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Polymeric, Monomeric, Dimeric",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Polymeric, Dimeric, Monomeric Chapter: p Block Elements (Group 15, 16, 17 & 18)",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_eda4901a71dc",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q254.\nJEE Main 2025 (28 Jan Shift 2)\nA group 15 element forms dπ −dπ bond with transition metals. It also forms hydride, which is a strongest base\namong the hydrides of other group members that form dπ −dπ bond. The atomic number of the element is ____.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "15",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_e0123dbe99f5",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q255.\nJEE Main 2025 (24 Jan Shift 1)\nThe large difference between the melting and boiling points of oxygen and sulphur may be explained on the basis of",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Atomicity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Electron gain enthalpy",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Electronegativity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Atomic size",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_373e6c6da04f",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q256.\nJEE Main 2025 (23 Jan Shift 1)\nThe incorrect statement among the following is\n(1)PH₃ shows lower proton affinity than NH₃.\n(2)SO₂ can act as an oxidizing agent, but not as a reducing agent.\n(3)PF₃ exists but NF₅ does not.\n(4)NO₂ can dimerise easily.\nChemistry Top 500 PYQs of JEE Main",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "2",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_88972612efac",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q257.\nJEE Main 2025 (22 Jan Shift 1)\nWhich of the following electrolyte can be used to obtain H₂ S₂O₈ by the process of electrolysis?",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Dilute solution of sodium sulphate.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Acidified dilute solution of sodium sulphate.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Dilute solution of sulphuric acid",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Concentrated solution of sulphuric acid",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_9bba65494ae6",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q258.\nJEE Main 2025 (2 April Shift 2)\nThe nature of oxide (TeO₂) and hydride (TeH₂) formed by Te, respectively are:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Oxidising and acidic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Reducing and basic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Reducing and acidic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Oxidising and basic",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_dd9cf537c3b5",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q259.\nJEE Main 2024 (29 Jan Shift 2)\nAnomalous behaviour of oxygen is due to its",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Large size and high electronegativity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Small size and low electronegativity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Small size and high electronegativity",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Large size and low electronegativity",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_b9f12844dbed",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q260.\nJEE Main 2024 (01 Feb Shift 2)\nThe strongest reducing agent amont the following is:\n(1)NH₃ (2)SbH₃\n(3)BiH₃ (4)PH₃",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "3",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_4271e9c28476",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q261.\nJEE Main 2020 (06 Sep Shift 1)\nThe correct statement with respect to dinitrogen is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "N₂ is paramagnetic in nature.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "it can combine with dioxygen at 25°C",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "liquid dinitrogen is not used in cryosurgery.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "it can be used as an inert diluent for reactive chemicals Chapter: d and f Block Elements",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_b445bd82c55d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q262.\nJEE Main 2025 (7 April Shift 2)\n'X' is the number of acidic oxides among VO₂, V₂O₃, CrO₃, V₂O₅ and Mn₂O₇. The primary valency of cobalt in\n[Co(H₂NCH₂CH₂NH₂)₃]₂(SO₄)₃ is Y. The value of X + Y is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "5",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "4",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "2",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "3",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_d532ded746af",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q263.\nJEE Main 2025 (7 April Shift 1)\nThe number of valence electrons present in the metal among Cr, Co, Fe and Ni which has the lowest enthalpy of\natomisation is\n(1)8 (2)9 (3)6 (4)10\nChemistry Top 500 PYQs of JEE Main",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "3",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_66a974229748",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q264.\nJEE Main 2025 (7 April Shift 1)\nThe first transition series metal 'M' has the highest enthalpy of atomisation in its series. One of its aquated ion\n($M^{n†}$) exists in green colour. The nature of the oxide formed by the above $M^{n-}$ ion is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "neutral",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "acidic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "basic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "amphoteric",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_39647dc94c8d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q265.\nJEE Main 2025 (3 April Shift 2)\nGiven below are two statements:\nStatement I : CrO₃ is a stronger oxidizing agent than MoO₃\nStatement II: Cr(VI) is more stable than Mo(VI)\nIn the light of the above statements, choose the\ncorrect answer from the options given below",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement I is false but Statement II is true",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Statement I is true but Statement II is false",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both Statement I and Statement II are true",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Both Statement I and Statement II are false",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_337cedf47335",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q266.\nJEE Main 2025 (3 April Shift 1)\nThe metal ions that have the calculated spin only magnetic moment value of 4.9 B.M. are\nA. Cr²⁺\nB. Fe²⁺\nC. Fe³⁺\nD. Co²⁺\nE. Mn³⁺\nChoose the correct answer from the options given below",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A, C and E only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A, D and E only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "B and E only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A, B and E only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_f01b0a057230",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q267.\nJEE Main 2025 (3 April Shift 1)\nConsider the following reactions\nCrO₂$Cl_{2( Vapour )}$ + NaOH → B + NaCl + H₂O\nB + H $\\xrightarrow{+}$ C + H₂O\nThe number of terminal 'O' present in the compound 'C' is ______.",
+      "hasImage": true,
+      "questionImage": "data:image/png;base64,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16tUKs+fPz9r1iyFQrFz504I40gTwG4PnxVCpuAl69ixY25urtVqzc/PP3HixLlz5xCJcuzYsbZt206fPt1kMjU2Nq5Zs+arr76qra3V6/VyuTwzM1On08G43LlzZ6PR6PV6N23aFIvFvvvuu3PnzuXl5RUUFLz88svPP/+8w+GAQ2z58uVffPHFuXPnhgwZIhaLrVarTqe79957lUql1Wr97LPP9u7d29DQ8N13323evPnSpUuPPfYYJJpIJLJ06dJjx46BjTt37uxwOFatWrVnz56LFy/27t3b6XReiyXA82azOTU1FfI4LWRLXVhwT8Visdra2pMnT4bD4X379pWVlfn9/rfffvvVV1996KGHli1bplQqq6qqVq1atXr16lOnTiUSCZPJ1K5du+bNm7tcrsbGxs8+++zUqVOnT58uLS0tLCxMSUmJRqO5ubndu3cPBoPnzp0rKytbvnz5ihUrBg0aNHDgQOg61HsZi8UaGxv379+/fv364uJi7PeITlEqlSqVCkrJrl271q1bV1VVdfr06R49eqCeJlxtLVq0KC0tnTdvXkZGxsWLF999993+/fvPnz8fTDJixAitVnv69On333//wIEDR44csVqthYWFXq+3TZs23bt3T0lJ2bBhw969ewsKCj799NO777776NGj4XBYp9OhxNzzzz9/6NAhtVo9e/bst956y+FwzJo1q3379vX19ejksWPHtm/frlQqO3XqtH79+ueffz4zM/Ps2bOff/45thAIlTdYWO9HyyLQfFJqZeALMvzKPY2NjUlB6VAZ+LV5bsxSgJ5AQOPvCTQZmWbywsbkdDohZRw9evTAgQM0yZpWZEE3qLxz6NChlStXLliw4ODBg/yCKCB+sj0iN39iyQ8qd9CHUoMRGqQVjxCqzRdF+YVVTp48uXr16tLSUritsVXSKjIXL17ct2/f7Nmzd+3axbIshoKf8UpNfmfOnJk9e/bnn38OkxCM0QhQhx4Nm1GPHj3400RrJdB38fl8NOU86Vk2mw1yAZXyMGv8gGRcoQZESGqXL1/Oz89fsGDB6tWri4uLYfKGJJsU+c+yrNPphEHZ5/PRb91u99q1az/66KNNmzahro/H46H1OF5++WUsyzvuuOPVV1+liQZUxNu/f39eXl5eXt62bdsaGhrQt6SJxhBFo9H8/HyWZS9duiSVSnfv3t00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",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "6",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_92d48fed16ff",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q268.\nJEE Main 2025 (29 Jan Shift 1)\nThe molar mass of the water insoluble product formed from the fusion of chromite ore (FeCr₂O₄) with Na₂CO₃ in\npresence of O₂ is _______ g mol⁻¹.\nChemistry Top 500 PYQs of JEE Main",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "160",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_cf24a854b31c",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q269.\nJEE Main 2025 (28 Jan Shift 2)\nThe amphoteric oxide among V₂O₃, V₂O₄ and V₂O₅, upon reaction with alkali leads to formation of an oxide\nanion. The oxidation state of V in the oxide anion is:\n(1)+3 (2)+4\n(3)+7 (4)+5",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "4",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_3bbec0958494",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q270.\nJEE Main 2025 (28 Jan Shift 2)\nIdentify the inorganic sulphides that are yellow in colour:\n(A) (NH₄)₂ S\n(B) Pbs\n(C) Cus\n(D) As₂ S₃\n(E) As₂ S₅\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A), (D) and (E) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(D) and (E) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A) and (B) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(A) and (C) only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_8df9b3f595a3",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q271.\nJEE Main 2025 (23 Jan Shift 2)\nConsider the following reactions\nK₂Cr₂O₇ $\\xrightarrow[-\\text{H}_2\\text{O}]{\\text{KOH}}$ [A] $\\xrightarrow[-\\text{H}_2\\text{O}]{\\text{H}_2\\text{SO}_4}$ [ B] + K₂SO₄\nThe products [A] and [B], respectively are:\n(1)K₂CrO₄ and CrO\n(2)K₂CrO₄ and Cr₂O₃\n(3)K₂CrO₄ and K₂Cr₂O₇\n(4)K₂Cr(OH)₆ and Cr₂O₃",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "3",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_21e1b729fe97",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q272.\nJEE Main 2025 (22 Jan Shift 2)\nNiobium ( Nb) and ruthenium (Ru) have \"x\" and \"y\" number of electrons in their respective 4 d orbitals. The\nvalue of x + y is ______.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "11",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_496bf68b48b8",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q273.\nJEE Main 2025 (22 Jan Shift 1)\nLanthanoid ions with 4f ⁷ configuration are:\n(A) Eu²⁺\n(B) Gd³⁺\n(C) Eu³⁺\n(D) Tb³⁺\n(E) Sm²⁺\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A) and (D) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(B) and (C) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A) and (B) only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(B) and (E) only Chemistry Top 500 PYQs of JEE Main",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_23d842f279f9",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q274.\nJEE Main 2024 (31 Jan Shift 2)\nChoose the correct statements from the following\nA. Mn₂ O₇ is an oil at room temperature\nB. V₂O₄ reacts with acid to give VO₂²⁺\nC. CrO is a basic oxide\nD. V₂O₅ does not react with acid\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A, B and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A, B and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B and C only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_17fa76481b6d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q275.\nJEE Main 2024 (30 Jan Shift 1)\nMatch List-I with List-II\nList I (Species) | List II (Electronic distribution)\nA. | Cr⁺² i. | 3d⁸\nB. Mn⁺ ii. 3d³4s¹\nC. Ni⁺² iii. .3d⁴\nD. V⁺ iv. 3d⁵4s¹\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "(A)-I, (B)-II, (C)-III, (D)-IV",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "(A)-III, (B) - IV, (C) - I, (D)-II",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "(A)-IV, (B)-III, (C)-I, (D)-II",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "(A)-II, (B)-I, (C)-IV, (D)-III",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_964c035b9303",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q276.\nJEE Main 2024 (29 Jan Shift 2)\nWhich of the following acts as a strong reducing agent? (Atomic number: Ce = 58, Eu = 63, Gd = 64, Lu = 71)\n(1)Lu³⁺ (2)Gd³⁺\n(3)Eu²⁺ (4)Ce⁴⁺",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "3",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_6f1ace22d4e2",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q277.\nJEE Main 2024 (29 Jan Shift 1)\nIn alkaline medium. MnO₄⁻ oxidises I⁻ to\n(1)IO₄⁻ (2)IO⁻\n(3)I₂ (4)IO₃⁻",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "4",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_35da9f363771",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q278.\nJEE Main 2024 (09 Apr Shift 1)\nNumber of colourless lanthanoid ions among the following is ________\nEu³⁺, Lu³⁺, Nd³⁺, La³⁺, Sm³⁺",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "2",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_fb9e5266d9f5",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q279.\nJEE Main 2024 (08 Apr Shift 1)\nThe 'spin only' magnetic moment value of MO₄²⁻ is _______ BM. (Where M is a metal having least metallic radii.\namong Sc, Ti, V, Cr, Mn and Zn).\n(Given atomic number: Sc = 21, Ti = 22, V = 23, Cr = 24, Mn = 25 and Zn = 30)\nChemistry Top 500 PYQs of JEE Main",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "0",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_67642ed4db4b",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q280.\nJEE Main 2024 (05 Apr Shift 1)\nThe metal that shows highest and maximum number of oxidation state is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Fe (2)Mn",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Co",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Ti",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_4a56576f565c",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q281.\nJEE Main 2024 (05 Apr Shift 1)\nThe spin-only magnetic moment value of the ion among Ti²⁺, V²⁺, Co³⁺ and Cr²⁺, that acts as strong oxidising\nagent in aqueous solution is _______ BM (Near integer).\n(Given atomic numbers: Ti: 22, V : 23, Cr: 24, Co: 27)",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "5",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_87afd56a35d4",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q282.\nJEE Main 2024 (04 Apr Shift 2)\nWhen MnO₂ and H₂SO₄ is added to a salt (A), the greenish yellow gas liberated as salt (A) is:\n(1)CaI₂ (2)NaBr\n(3)KNO₃ (4)NH₄Cl",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "4",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_2106b2e4496f",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q283.\nJEE Main 2024 (01 Feb Shift 2)\nWhich of the following compounds show colour due to d −d transition?\n(1)CuSO₄ ⋅5H₂O (2)K₂ Cr₂ O₇\n(3)K₂ CrO₄ (4)KMnO₄",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "1",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_aaf7e64acdf4",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q284.\nJEE Main 2023 (29 Jan Shift 2)\nA solution of CrO₅ in amyl alcohol has a....colour",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Green",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Orange-Red",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Yellow",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Blue",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_703b221cae57",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q285.\nJEE Main 2023 (11 Apr Shift 1)\nWhen a solution of mixture having two inorganic salts was treated with freshly prepared ferrous sulphate in acidic\nmedium, a dark brown ring was formed whereas on treatment with neutral FeCl₃, it gave deep red colour which\ndisappeared on boiling and a brown red ppt was formed. The mixture contains",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "SO₃² ⁻& CH₃ COO⁻ (2)CH₃ COO⁻& NO₃⁻",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "SO₃² ⁻&C₂O₄²⁻",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "C₂O₄²⁻ & NO₃⁻",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "B",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_b9b496562bec",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q286.\nJEE Main 2023 (10 Apr Shift 1)\nGiven below aretwo statements:\nStatement I : Aqueous solution of K₂ Cr₂ O₇ is preferred as a primary standard in volumetric analysis over\nNa₂ Cr₂ O₇ aqueous solution.\nStatement II: K₂ Cr₂ O₇ has a higher solubility in water than Na₂ Cr₂ O₇.\nIn the light of the above statements,\nchoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Statement I is false but Statement II is true",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Both Statement I and Statement II are true",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Statement I is true but Statement II is false",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Both Statement I and Statement II are false Chemistry Top 500 PYQs of JEE Main",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_6e47d691da5c",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q287.\nJEE Main 2023 (01 Feb Shift 1)\nHighest oxidation state of Mn is exhibited in Mn₂ O₇. The correct statements about Mn₂ O₇ are\n(A) Mn is tetrahedrally surrounded by oxygen atoms\n(B) Mn is octahedrally surrounded by oxygen atoms\n(C) Contains Mn −O −Mn bridge\n(D) Contains Mn −Mn bond.\nChoose the correct answer from the options given below",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A and C only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "B and D only",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "B and C only",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_de8b93322b67",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q288.\nJEE Main 2022 (27 Jul Shift 2)\nThe oxidation state of manganese in the product obtained in a reaction of potassium permanganate and hydrogen\nperoxide in basic medium is",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "4",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_1f3c2f9c6c52",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q289.\nJEE Main 2022 (26 Jul Shift 2)\nThe spin-only magnetic moment value of the compound with strongest oxidizing ability among MnF₄, MnF₃ and\nMnF₂ is_____ B. M (nearest integer)",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "5",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_3b023c430910",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q290.\nJEE Main 2021 (27 Aug Shift 2)\nPotassium permanganate on heating at 513 K gives a product which is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "paramagnetic and colourless",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "diamagnetic and colourless",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "diamagnetic and green",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "paramagnetic and green",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_b2214797b74d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q291.\nJEE Main 2020 (05 Sep Shift 1)\nThe correct electronic configuration and spin-only magnetic moment (BM) of Gd³⁺(Z = 64), respectively, are:\n(1)[Xe]4f ⁷ and 8. 9 (2)[Xe]4f ⁷ and 7. 9\n(3)[Xe]5f ⁷ and 8. 9 (4)[Xe]5f ⁷ and 7. 9\nChapter: Coordination Compounds",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "2",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_4b64d6af5e35",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q292.\nJEE Main 2025 (8 April Shift 2)\nGiven below are two statements:\nStatement I : A homolepitc octahedral complex, formed using monodentate ligands, will not show stereoisomerism.\nStatement II: cis- and trans- platin are heteroleptic complexes of Pd.\nIn the light of the above statements, choose the correct answer from the options given below.",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Both statement I and Statement II are false.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Statement I is false but Statement II is true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Both statement I and Statement II are true.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Statement I is true but Statement II is false. Chemistry Top 500 PYQs of JEE Main",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_53f362f6967d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q293.\nJEE Main 2025 (8 April Shift 2)\nMatch the LIST-I with LIST-II\nLIST-I | LIST-II\n(Complex/ | (Shape & magnetic\nSpecies) | moment)\nA. | [Ni(CO)₄] | I. | Tetrahedral, 2.8 BM\nB. | [Ni(CN)₄]²⁻ | II. | Square planar, 0 BM\nC. | [NiCl₄]²⁻ | III. | Tetrahedral, 0 BM\nD. | [MnBr₄]²⁻ | IV. | Tetrahedral, 5.9 BM\nChoose the correct answer from the options given below:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "A-III, B-IV, C-II, D-I",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "A-I, B-II, C-III, D-IV",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "A-III, B-II, C-I, D-IV",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "A-IV, B-I, C-III, D-II",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_8b8c0c24654c",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q294.\nJEE Main 2025 (7 April Shift 2)\nThe number of unpaired electrons responsible for the paramagnetic nature of the following complex species are\nrespectively:\n[Fe(CN)₆]³⁻, [FeF₆]³⁻, [CoF₆]³⁻, [Mn(CN)₆]³⁻\n(1)1, 5, 4, 2 (2)1, 5, 5, 2\n(3)1, 1, 4, 2 (4) 1.4.4.2",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "1",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_5eb35d62b1a7",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q295.\nJEE Main 2025 (7 April Shift 1)\nAn octahedral complex havin g molecular composition Co. 5NH₃. Cl. SO₄ has two isomers A and B. The solution of\nA gives a white precipitate with AgNO₃ solution and the solution of B gives white precipitate with BaCl₂ solution.\nThe type of isomerism exhibited by the complex is,",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Co-ordinate isomerism",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Linkage isomerism",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Ionisation isomerism",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Geometrical isomerism",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "C",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_ec61fab7319f",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q296.\nJEE Main 2025 (7 April Shift 1)\nThe number of paramagnetic complex among [FeF₆]³⁻, [Fe(CN)₆]³⁻, [Mn(CN)₆]³⁻, [Co(C₂O₄)₃]³⁻, [MnCl₆]³⁻\nand [CoF₆]³⁻, which involved d²sp³ hybridization is ____",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "2",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_553f6cd84e66",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "integer",
+      "text": "Q297.\nJEE Main 2025 (4 April Shift 2)\nThe correct order of [FeF₆]³⁻, [CoF₆]³⁻, [Ni(CO)₄] and [Ni(CN)₄]²⁻ complex species based on the number of\nunpaired electrons present is:\n(1)[FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CN)₄]²⁻ > [Ni(CO)₄]\n(2)[Ni(CN)₄]²⁻ > [FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CO)₄]\n(3)[CoF₆]³⁻ > [FeF₆]³⁻ > [Ni(CO)₄] > [Ni(CN)₄]²⁻\n(4)[FeF₆]³⁻ > [CoF₆]³⁻ > [Ni(CN)₄]²⁻ = [Ni(CO)₄]\nChemistry Top 500 PYQs of JEE Main",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [],
+      "correctAnswer": "4",
+      "marks": 4,
+      "negativeMarks": 0,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_9012e9d5cb3d",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q298.\nJEE Main 2025 (4 April Shift 2)\n'X' is the number of electrons in $t_{2g}$ orbitals of the most stable complex ion among [Fe(NH₃)₆]³⁺,\n[Fe (Cl₆)]³⁻, [Fe(C₂O₄)₃]³⁻ and [Fe(H₂O)₆]³⁺. The nature of oxide of vanadium of the type V₂$O_{X}$ is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "Acidic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "Neutral",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "Basic",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "Amphoteric",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_fcc0231ca953",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q299.\nJEE Main 2025 (3 April Shift 1)\nThe correct order of the complexes [Co(NH₃)₅ (H₂O)]³⁺ (A),\n[Co(NH₃)₆]³⁺ (B),\n[Co(CN)₆]³⁻(C) and [CoCl(NH₃)₅]²⁺(D) in terms wavelength of light absorbed is:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "D>A>B>C",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "C>B>D>A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "D>C>B>A",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "C>B>A>D",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "A",
+      "marks": 4,
+      "negativeMarks": 1,
+      "solution": "",
+      "saved": false,
+      "done": false
+    },
+    {
+      "id": "q_491f8f597e09",
+      "subject": "Chemistry",
+      "categoryId": "cat_f87c4ef37216",
+      "type": "single",
+      "text": "Q300.\nJEE Main 2025 (29 Jan Shift 2)\nThe calculated spin-only magnetic moments of K₃ [Fe(OH)₆] and K₄ [Fe(OH)₆] respectively are:",
+      "hasImage": false,
+      "questionImage": "",
+      "optionsHaveImages": false,
+      "options": [
+        {
+          "id": "A",
+          "text": "3.87 and 4.90 B.M.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "B",
+          "text": "4.90 and 5.92 B.M.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "C",
+          "text": "4.90 and 4.90 B.M.",
+          "hasImage": false,
+          "image": ""
+        },
+        {
+          "id": "D",
+          "text": "5.92 and 4.90 B.M.",
+          "hasImage": false,
+          "image": ""
+        }
+      ],
+      "correctAnswer": "D",
       "marks": 4,
       "negativeMarks": 1,
       "solution": "",
